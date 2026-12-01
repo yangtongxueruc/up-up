@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-01 10:43",
+ "generated_at": "2026-12-01 22:59",
  "regimes": {
   "强涨": {
-   "n": 32960,
+   "n": 33039,
    "base": 49.4,
-   "ruleA_n": 1546,
+   "ruleA_n": 1549,
    "ruleA_hr": 46.3,
    "excess": -3.1,
    "ruleA_ret": 0.06
@@ -51,14 +51,14 @@
   }
  },
  "overall": {
-  "n": 114008,
+  "n": 114087,
   "base": 42.8,
-  "ruleA_n": 5844,
+  "ruleA_n": 5847,
   "ruleA_hr": 41.2,
   "excess": -1.7
  },
  "all_rules": {
-  "generated_at": "2026-12-01 10:43",
+  "generated_at": "2026-12-01 22:59",
   "count": 35,
   "catalog": [
    {
@@ -365,7 +365,7 @@
     "scope": "buy",
     "timing": "1430",
     "signal_time": "1430",
-    "verdict": "显著为负"
+    "verdict": "不显著"
    },
    {
     "id": "briefWB6",
@@ -380,121 +380,121 @@
   "by_regime": {
    "强涨": {
     "E": {
-     "n": 18523,
-     "hr": 57.52,
-     "excess_pp": 5.48,
-     "alpha": 0.1092,
-     "t": 2.02,
-     "days": 29
+     "n": 18574,
+     "hr": 57.45,
+     "excess_pp": 5.42,
+     "alpha": 0.0615,
+     "t": 0.87,
+     "days": 30
     },
     "briefA1": {
-     "n": 13250,
-     "hr": 58.88,
-     "excess_pp": 6.83,
-     "alpha": -0.0212,
-     "t": -0.34,
-     "days": 29
+     "n": 13292,
+     "hr": 58.77,
+     "excess_pp": 6.75,
+     "alpha": -0.0866,
+     "t": -0.98,
+     "days": 30
     },
     "briefA2": {
-     "n": 10097,
-     "hr": 56.41,
-     "excess_pp": 4.37,
-     "alpha": -0.1264,
-     "t": -2.0,
-     "days": 29
+     "n": 10126,
+     "hr": 56.35,
+     "excess_pp": 4.32,
+     "alpha": -0.1582,
+     "t": -2.3,
+     "days": 30
     },
     "briefA3": {
-     "n": 3611,
-     "hr": 56.38,
-     "excess_pp": 4.34,
-     "alpha": 0.1083,
-     "t": 0.75,
-     "days": 29
+     "n": 3644,
+     "hr": 55.95,
+     "excess_pp": 3.93,
+     "alpha": -0.004,
+     "t": -0.02,
+     "days": 30
     },
     "briefA4": {
      "n": 914,
      "hr": 48.47,
-     "excess_pp": -3.57,
+     "excess_pp": -3.56,
      "alpha": -0.214,
      "t": -1.12,
      "days": 21
     },
     "briefA5": {
-     "n": 16999,
-     "hr": 54.01,
-     "excess_pp": 1.97,
-     "alpha": -0.0265,
-     "t": -0.46,
-     "days": 29
+     "n": 17047,
+     "hr": 53.94,
+     "excess_pp": 1.91,
+     "alpha": -0.0735,
+     "t": -1.01,
+     "days": 30
     },
     "briefA6": {
      "n": 120,
      "hr": 52.5,
-     "excess_pp": 0.46,
+     "excess_pp": 0.47,
      "alpha": 0.609,
      "t": 1.93,
      "days": 10
     },
     "briefB1": {
-     "n": 12493,
+     "n": 12526,
      "hr": 48.77,
-     "excess_pp": -0.61,
-     "alpha": -0.2776,
-     "t": -5.26,
-     "days": 29
+     "excess_pp": -0.6,
+     "alpha": -0.2597,
+     "t": -4.8,
+     "days": 30
     },
     "briefB2": {
-     "n": 8545,
-     "hr": 49.91,
-     "excess_pp": 0.53,
-     "alpha": -0.027,
-     "t": -0.29,
-     "days": 29
+     "n": 8571,
+     "hr": 49.85,
+     "excess_pp": 0.49,
+     "alpha": -0.0697,
+     "t": -0.71,
+     "days": 30
     },
     "briefB3": {
-     "n": 12867,
-     "hr": 55.45,
-     "excess_pp": 6.07,
-     "alpha": -0.0671,
-     "t": -1.08,
-     "days": 29
+     "n": 12905,
+     "hr": 55.37,
+     "excess_pp": 6.01,
+     "alpha": -0.1149,
+     "t": -1.5,
+     "days": 30
     },
     "briefB4": {
-     "n": 10819,
-     "hr": 53.63,
-     "excess_pp": 4.25,
-     "alpha": -0.0484,
-     "t": -0.48,
-     "days": 29
+     "n": 10865,
+     "hr": 53.52,
+     "excess_pp": 4.15,
+     "alpha": -0.0953,
+     "t": -0.88,
+     "days": 30
     },
     "briefB5": {
-     "n": 8350,
-     "hr": 38.11,
-     "excess_pp": -11.27,
-     "alpha": -0.3964,
-     "t": -1.99,
-     "days": 29
+     "n": 8361,
+     "hr": 38.15,
+     "excess_pp": -11.21,
+     "alpha": -0.3118,
+     "t": -1.49,
+     "days": 30
     },
     "BUY": {
-     "n": 31561,
-     "hr": 51.22,
+     "n": 31636,
+     "hr": 51.21,
      "excess_pp": -0.82,
-     "alpha": -0.1019,
-     "t": -4.89,
-     "days": 29
+     "alpha": -0.1014,
+     "t": -5.03,
+     "days": 30
     },
     "A": {
-     "n": 1546,
-     "hr": 50.06,
-     "excess_pp": -1.98,
-     "alpha": -0.0649,
-     "t": -0.49,
-     "days": 29
+     "n": 1549,
+     "hr": 50.03,
+     "excess_pp": -1.99,
+     "alpha": -0.0158,
+     "t": -0.12,
+     "days": 30
     },
     "B": {
      "n": 359,
      "hr": 52.65,
-     "excess_pp": 0.6,
+     "excess_pp": 0.62,
      "alpha": -0.1335,
      "t": -0.66,
      "days": 27
@@ -502,39 +502,39 @@
     "C": {
      "n": 542,
      "hr": 52.21,
-     "excess_pp": 0.17,
+     "excess_pp": 0.19,
      "alpha": 0.0136,
      "t": 0.08,
      "days": 25
     },
     "D": {
-     "n": 1487,
+     "n": 1491,
      "hr": 51.58,
-     "excess_pp": -0.46,
-     "alpha": -0.1082,
-     "t": -0.48,
-     "days": 29
+     "excess_pp": -0.45,
+     "alpha": -0.0233,
+     "t": -0.1,
+     "days": 30
     },
     "briefZT1": {
      "n": 164,
      "hr": 73.17,
-     "excess_pp": 21.13,
+     "excess_pp": 21.14,
      "alpha": 3.3914,
      "t": 6.73,
      "days": 18
     },
     "MF": {
-     "n": 870,
-     "hr": 64.48,
-     "excess_pp": 12.44,
-     "alpha": 1.5728,
-     "t": 6.97,
-     "days": 29
+     "n": 900,
+     "hr": 63.0,
+     "excess_pp": 10.97,
+     "alpha": 1.4474,
+     "t": 5.75,
+     "days": 30
     },
     "R": {
-     "n": 3498,
-     "hr": 51.8,
-     "excess_pp": -0.24,
+     "n": 3500,
+     "hr": 51.77,
+     "excess_pp": -0.25,
      "alpha": 0.0433,
      "t": 0.24,
      "days": 28
@@ -542,23 +542,23 @@
     "S": {
      "n": 976,
      "hr": 50.41,
-     "excess_pp": -1.63,
+     "excess_pp": -1.62,
      "alpha": 0.6584,
      "t": 1.97,
      "days": 24
     },
     "SC": {
-     "n": 1898,
-     "hr": 63.38,
-     "excess_pp": 11.34,
-     "alpha": 0.9921,
-     "t": 4.67,
-     "days": 28
+     "n": 1901,
+     "hr": 63.28,
+     "excess_pp": 11.26,
+     "alpha": 0.8838,
+     "t": 3.81,
+     "days": 29
     },
     "SN": {
-     "n": 1,
-     "hr": 100.0,
-     "excess_pp": 47.96,
+     "n": 3,
+     "hr": 33.33,
+     "excess_pp": -18.69,
      "alpha": null,
      "t": null,
      "days": 0
@@ -566,7 +566,7 @@
     "briefWZ1": {
      "n": 14,
      "hr": 71.43,
-     "excess_pp": 19.39,
+     "excess_pp": 19.4,
      "alpha": null,
      "t": null,
      "days": 1
@@ -574,7 +574,7 @@
     "briefWZ2": {
      "n": 41,
      "hr": 78.05,
-     "excess_pp": 26.01,
+     "excess_pp": 26.02,
      "alpha": 5.8547,
      "t": 2.67,
      "days": 5
@@ -582,7 +582,7 @@
     "briefWZ3": {
      "n": 41,
      "hr": 78.05,
-     "excess_pp": 26.01,
+     "excess_pp": 26.02,
      "alpha": 5.8547,
      "t": 2.67,
      "days": 5
@@ -590,7 +590,7 @@
     "briefWZ4": {
      "n": 164,
      "hr": 73.17,
-     "excess_pp": 21.13,
+     "excess_pp": 21.14,
      "alpha": 3.3914,
      "t": 6.73,
      "days": 18
@@ -598,7 +598,7 @@
     "briefWZ5": {
      "n": 150,
      "hr": 73.33,
-     "excess_pp": 21.29,
+     "excess_pp": 21.31,
      "alpha": 3.7685,
      "t": 7.43,
      "days": 17
@@ -606,58 +606,58 @@
     "briefWZ6": {
      "n": 147,
      "hr": 72.11,
-     "excess_pp": 20.07,
+     "excess_pp": 20.08,
      "alpha": 3.2869,
      "t": 5.93,
      "days": 17
     },
     "briefWB1": {
-     "n": 3154,
-     "hr": 66.74,
-     "excess_pp": 14.7,
-     "alpha": 0.1509,
-     "t": 0.98,
-     "days": 29
+     "n": 3167,
+     "hr": 66.5,
+     "excess_pp": 14.47,
+     "alpha": 0.0125,
+     "t": 0.06,
+     "days": 30
     },
     "briefWB2": {
-     "n": 2039,
-     "hr": 50.07,
-     "excess_pp": -1.97,
-     "alpha": -0.0992,
-     "t": -0.41,
-     "days": 29
+     "n": 2042,
+     "hr": 50.1,
+     "excess_pp": -1.93,
+     "alpha": -0.0416,
+     "t": -0.17,
+     "days": 30
     },
     "briefWB3": {
-     "n": 8037,
-     "hr": 62.16,
-     "excess_pp": 10.12,
-     "alpha": 0.0515,
-     "t": 0.51,
-     "days": 29
+     "n": 8066,
+     "hr": 61.99,
+     "excess_pp": 9.96,
+     "alpha": -0.049,
+     "t": -0.35,
+     "days": 30
     },
     "briefWB4": {
-     "n": 13250,
-     "hr": 58.88,
-     "excess_pp": 6.83,
-     "alpha": -0.0212,
-     "t": -0.34,
-     "days": 29
+     "n": 13292,
+     "hr": 58.77,
+     "excess_pp": 6.75,
+     "alpha": -0.0866,
+     "t": -0.98,
+     "days": 30
     },
     "briefWB5": {
-     "n": 8160,
-     "hr": 49.91,
-     "excess_pp": -2.13,
-     "alpha": -0.1341,
-     "t": -1.07,
-     "days": 29
+     "n": 8179,
+     "hr": 49.93,
+     "excess_pp": -2.09,
+     "alpha": -0.0876,
+     "t": -0.68,
+     "days": 30
     },
     "briefWB6": {
-     "n": 4693,
-     "hr": 44.51,
-     "excess_pp": -7.53,
-     "alpha": -0.3135,
-     "t": -2.15,
-     "days": 29
+     "n": 4705,
+     "hr": 44.59,
+     "excess_pp": -7.44,
+     "alpha": -0.2277,
+     "t": -1.38,
+     "days": 30
     }
    },
    "涨": {
@@ -2055,10 +2055,9 @@
     "B",
     "briefWB1",
     "briefWB3",
-    "briefWB4",
-    "briefWB5"
+    "briefWB4"
    ],
-   "不显著": 12,
+   "不显著": 13,
    "样本不足": 1
   },
   "report": "analysis/rule_revalidation.html"
