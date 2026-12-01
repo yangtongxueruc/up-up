@@ -1,64 +1,64 @@
 {
  "meta": {
-  "D": 155,
-  "N": 112233,
+  "D": 156,
+  "N": 114008,
   "start": "2026-04-10",
-  "end": "2026-11-26",
-  "zt_n": 4131,
-  "buy_n": 108102,
+  "end": "2026-11-27",
+  "zt_n": 4288,
+  "buy_n": 109720,
   "cost": 0.2,
   "zt_thr": 9.5,
-  "generated_at": "2026-11-30 10:39",
-  "elapsed": 0.7
+  "generated_at": "2026-12-01 10:43",
+  "elapsed": 0.8
  },
  "benchmark": [
   {
    "label": "① 全池（符合条件即买，含涨停）",
-   "days": 155,
-   "n": 112233,
-   "per_day": 724.1,
-   "day_mean": -0.053,
-   "cum_gross": -8.8,
-   "cum_net": -33.2,
-   "win": 43.2,
-   "payoff": 1.19,
-   "breakeven": 45.6
+   "days": 156,
+   "n": 114008,
+   "per_day": 730.8,
+   "day_mean": -0.035,
+   "cum_gross": -6.3,
+   "cum_net": -31.5,
+   "win": 43.9,
+   "payoff": 1.22,
+   "breakeven": 45.1
   },
   {
    "label": "② 可直买组（14:30 未涨停，市价可成交）",
-   "days": 155,
-   "n": 108102,
-   "per_day": 697.4,
-   "day_mean": -0.111,
-   "cum_gross": -16.6,
-   "cum_net": -38.9,
-   "win": 42.7,
-   "payoff": 1.14,
-   "breakeven": 46.7
+   "days": 156,
+   "n": 109720,
+   "per_day": 703.3,
+   "day_mean": -0.095,
+   "cum_gross": -14.7,
+   "cum_net": -37.6,
+   "win": 43.3,
+   "payoff": 1.16,
+   "breakeven": 46.4
   },
   {
    "label": "③ 14:30 涨停组（需挂单排队，非市价可得）",
-   "days": 155,
-   "n": 4131,
-   "per_day": 26.7,
-   "day_mean": 1.258,
-   "cum_gross": 569.0,
-   "cum_net": 392.4,
-   "win": 57.9,
-   "payoff": 1.48,
-   "breakeven": 40.3
+   "days": 156,
+   "n": 4288,
+   "per_day": 27.5,
+   "day_mean": 1.295,
+   "cum_gross": 615.2,
+   "cum_net": 425.3,
+   "win": 59.3,
+   "payoff": 1.52,
+   "breakeven": 39.7
   }
  ],
  "mf": {
   "zt_share": 71.6
  },
  "forward": {
-  "checked_at": "2026-11-30 10:39",
-  "method": "时序holdout：前93天重新探索 → 后62天检验",
-  "best_oos_excess": -1.6,
-  "best_oos_pos_folds": "23/45",
+  "checked_at": "2026-12-01 10:43",
+  "method": "时序holdout：前93天重新探索 → 后63天检验",
+  "best_oos_excess": -0.7,
+  "best_oos_pos_folds": "24/46",
   "passed": false,
-  "verdict": "未通过前向检验（测试期超额-1.6pp≤0），不提升为主规则",
+  "verdict": "未通过前向检验（测试期超额-0.7pp≤0），不提升为主规则",
   "source": "validate_rule.forward_gate"
  },
  "rulesA": [
