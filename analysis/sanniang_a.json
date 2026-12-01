@@ -35,7 +35,9 @@
     "chg_close": 5.14,
     "turnover1430": 7.93,
     "float_mktcap_yi": 70.77,
-    "vol_ratio": 1.23
+    "vol_ratio": 1.23,
+    "p_next": 8.22,
+    "r_next": -1.79
    },
    {
     "code": "002413",
@@ -48,7 +50,9 @@
     "chg_close": 4.84,
     "turnover1430": 5.03,
     "float_mktcap_yi": 86.79,
-    "vol_ratio": 1.45
+    "vol_ratio": 1.45,
+    "p_next": 6.69,
+    "r_next": -0.3
    },
    {
     "code": "603708",
@@ -61,7 +65,9 @@
     "chg_close": 4.77,
     "turnover1430": 7.06,
     "float_mktcap_yi": 66.62,
-    "vol_ratio": 1.95
+    "vol_ratio": 1.95,
+    "p_next": 10.31,
+    "r_next": -4.0
    },
    {
     "code": "002342",
@@ -74,7 +80,9 @@
     "chg_close": 4.43,
     "turnover1430": 5.35,
     "float_mktcap_yi": 58.62,
-    "vol_ratio": 1.2
+    "vol_ratio": 1.2,
+    "p_next": 5.99,
+    "r_next": -2.28
    },
    {
     "code": "002181",
@@ -87,7 +95,9 @@
     "chg_close": 4.28,
     "turnover1430": 5.36,
     "float_mktcap_yi": 105.06,
-    "vol_ratio": 1.19
+    "vol_ratio": 1.19,
+    "p_next": 8.96,
+    "r_next": -3.03
    },
    {
     "code": "600666",
@@ -100,7 +110,9 @@
     "chg_close": 4.17,
     "turnover1430": 9.24,
     "float_mktcap_yi": 77.16,
-    "vol_ratio": 2.56
+    "vol_ratio": 2.56,
+    "p_next": 2.95,
+    "r_next": -1.67
    },
    {
     "code": "002115",
@@ -113,7 +125,9 @@
     "chg_close": 4.09,
     "turnover1430": 5.28,
     "float_mktcap_yi": 62.61,
-    "vol_ratio": 1.33
+    "vol_ratio": 1.33,
+    "p_next": 8.17,
+    "r_next": -2.62
    },
    {
     "code": "603538",
@@ -126,7 +140,9 @@
     "chg_close": 3.85,
     "turnover1430": 5.29,
     "float_mktcap_yi": 64.55,
-    "vol_ratio": 1.08
+    "vol_ratio": 1.08,
+    "p_next": 18.91,
+    "r_next": -1.41
    },
    {
     "code": "002190",
@@ -139,7 +155,9 @@
     "chg_close": 4.07,
     "turnover1430": 6.45,
     "float_mktcap_yi": 79.78,
-    "vol_ratio": 1.78
+    "vol_ratio": 1.78,
+    "p_next": 22.27,
+    "r_next": 0.5
    },
    {
     "code": "603175",
@@ -152,7 +170,9 @@
     "chg_close": 3.67,
     "turnover1430": 9.18,
     "float_mktcap_yi": 66.51,
-    "vol_ratio": 1.39
+    "vol_ratio": 1.39,
+    "p_next": 104.65,
+    "r_next": -4.42
    },
    {
     "code": "603341",
@@ -165,7 +185,9 @@
     "chg_close": 3.55,
     "turnover1430": 5.94,
     "float_mktcap_yi": 93.56,
-    "vol_ratio": 1.07
+    "vol_ratio": 1.07,
+    "p_next": 34.31,
+    "r_next": -2.0
    },
    {
     "code": "001314",
@@ -178,7 +200,9 @@
     "chg_close": 3.35,
     "turnover1430": 5.21,
     "float_mktcap_yi": 50.7,
-    "vol_ratio": 1.41
+    "vol_ratio": 1.41,
+    "p_next": 39.75,
+    "r_next": -2.45
    },
    {
     "code": "001232",
@@ -191,7 +215,9 @@
     "chg_close": 3.31,
     "turnover1430": 8.28,
     "float_mktcap_yi": 79.96,
-    "vol_ratio": 1.38
+    "vol_ratio": 1.38,
+    "p_next": 175.6,
+    "r_next": -3.05
    },
    {
     "code": "002310",
@@ -204,7 +230,9 @@
     "chg_close": 3.4,
     "turnover1430": 6.63,
     "float_mktcap_yi": 106.46,
-    "vol_ratio": 1.03
+    "vol_ratio": 1.03,
+    "p_next": 2.33,
+    "r_next": -4.12
    },
    {
     "code": "000593",
@@ -217,7 +245,9 @@
     "chg_close": 3.1,
     "turnover1430": 5.73,
     "float_mktcap_yi": 84.57,
-    "vol_ratio": 1.07
+    "vol_ratio": 1.07,
+    "p_next": 23.34,
+    "r_next": -1.27
    },
    {
     "code": "002045",
@@ -230,7 +260,9 @@
     "chg_close": 3.13,
     "turnover1430": 7.19,
     "float_mktcap_yi": 53.66,
-    "vol_ratio": 1.11
+    "vol_ratio": 1.11,
+    "p_next": 9.25,
+    "r_next": -3.34
    },
    {
     "code": "000533",
@@ -243,7 +275,9 @@
     "chg_close": 3.56,
     "turnover1430": 8.62,
     "float_mktcap_yi": 65.68,
-    "vol_ratio": 1.02
+    "vol_ratio": 1.02,
+    "p_next": 9.28,
+    "r_next": -3.03
    },
    {
     "code": "002249",
@@ -256,7 +290,9 @@
     "chg_close": 3.63,
     "turnover1430": 5.92,
     "float_mktcap_yi": 127.94,
-    "vol_ratio": 1.35
+    "vol_ratio": 1.35,
+    "p_next": 6.62,
+    "r_next": -3.22
    },
    {
     "code": "600088",
@@ -269,7 +305,9 @@
     "chg_close": 3.67,
     "turnover1430": 5.83,
     "float_mktcap_yi": 50.51,
-    "vol_ratio": 1.4
+    "vol_ratio": 1.4,
+    "p_next": 12.17,
+    "r_next": -3.87
    },
    {
     "code": "002292",
@@ -282,7 +320,9 @@
     "chg_close": 3.24,
     "turnover1430": 6.48,
     "float_mktcap_yi": 81.02,
-    "vol_ratio": 1.36
+    "vol_ratio": 1.36,
+    "p_next": 7.76,
+    "r_next": -2.63
    },
    {
     "code": "603687",
@@ -295,7 +335,9 @@
     "chg_close": 3.07,
     "turnover1430": 9.33,
     "float_mktcap_yi": 77.39,
-    "vol_ratio": 1.65
+    "vol_ratio": 1.65,
+    "p_next": 14.01,
+    "r_next": -0.5
    },
    {
     "code": "603166",
@@ -308,7 +350,9 @@
     "chg_close": 3.3,
     "turnover1430": 5.82,
     "float_mktcap_yi": 74.37,
-    "vol_ratio": 1.29
+    "vol_ratio": 1.29,
+    "p_next": 11.28,
+    "r_next": -2.25
    },
    {
     "code": "600693",
@@ -321,7 +365,9 @@
     "chg_close": 3.17,
     "turnover1430": 7.78,
     "float_mktcap_yi": 70.82,
-    "vol_ratio": 1.13
+    "vol_ratio": 1.13,
+    "p_next": 7.95,
+    "r_next": -2.21
    },
    {
     "code": "002580",
@@ -334,7 +380,9 @@
     "chg_close": 3.26,
     "turnover1430": 7.96,
     "float_mktcap_yi": 71.7,
-    "vol_ratio": 1.28
+    "vol_ratio": 1.28,
+    "p_next": 15.61,
+    "r_next": -1.27
    }
   ],
   "diag": {
@@ -344,7 +392,9 @@
    "band_3_5": 187,
    "band_turn": 27,
    "final": 24
-  }
+  },
+  "mean_r_next": -2.34,
+  "n_r_next": 24
  },
  "history": [
   {
@@ -4664,7 +4714,9 @@
      "chg_close": 5.14,
      "turnover1430": 7.93,
      "float_mktcap_yi": 70.77,
-     "vol_ratio": 1.23
+     "vol_ratio": 1.23,
+     "p_next": 8.22,
+     "r_next": -1.79
     },
     {
      "code": "002413",
@@ -4677,7 +4729,9 @@
      "chg_close": 4.84,
      "turnover1430": 5.03,
      "float_mktcap_yi": 86.79,
-     "vol_ratio": 1.45
+     "vol_ratio": 1.45,
+     "p_next": 6.69,
+     "r_next": -0.3
     },
     {
      "code": "603708",
@@ -4690,7 +4744,9 @@
      "chg_close": 4.77,
      "turnover1430": 7.06,
      "float_mktcap_yi": 66.62,
-     "vol_ratio": 1.95
+     "vol_ratio": 1.95,
+     "p_next": 10.31,
+     "r_next": -4.0
     },
     {
      "code": "002342",
@@ -4703,7 +4759,9 @@
      "chg_close": 4.43,
      "turnover1430": 5.35,
      "float_mktcap_yi": 58.62,
-     "vol_ratio": 1.2
+     "vol_ratio": 1.2,
+     "p_next": 5.99,
+     "r_next": -2.28
     },
     {
      "code": "002181",
@@ -4716,7 +4774,9 @@
      "chg_close": 4.28,
      "turnover1430": 5.36,
      "float_mktcap_yi": 105.06,
-     "vol_ratio": 1.19
+     "vol_ratio": 1.19,
+     "p_next": 8.96,
+     "r_next": -3.03
     },
     {
      "code": "600666",
@@ -4729,7 +4789,9 @@
      "chg_close": 4.17,
      "turnover1430": 9.24,
      "float_mktcap_yi": 77.16,
-     "vol_ratio": 2.56
+     "vol_ratio": 2.56,
+     "p_next": 2.95,
+     "r_next": -1.67
     },
     {
      "code": "002115",
@@ -4742,7 +4804,9 @@
      "chg_close": 4.09,
      "turnover1430": 5.28,
      "float_mktcap_yi": 62.61,
-     "vol_ratio": 1.33
+     "vol_ratio": 1.33,
+     "p_next": 8.17,
+     "r_next": -2.62
     },
     {
      "code": "603538",
@@ -4755,7 +4819,9 @@
      "chg_close": 3.85,
      "turnover1430": 5.29,
      "float_mktcap_yi": 64.55,
-     "vol_ratio": 1.08
+     "vol_ratio": 1.08,
+     "p_next": 18.91,
+     "r_next": -1.41
     },
     {
      "code": "002190",
@@ -4768,7 +4834,9 @@
      "chg_close": 4.07,
      "turnover1430": 6.45,
      "float_mktcap_yi": 79.78,
-     "vol_ratio": 1.78
+     "vol_ratio": 1.78,
+     "p_next": 22.27,
+     "r_next": 0.5
     },
     {
      "code": "603175",
@@ -4781,7 +4849,9 @@
      "chg_close": 3.67,
      "turnover1430": 9.18,
      "float_mktcap_yi": 66.51,
-     "vol_ratio": 1.39
+     "vol_ratio": 1.39,
+     "p_next": 104.65,
+     "r_next": -4.42
     },
     {
      "code": "603341",
@@ -4794,7 +4864,9 @@
      "chg_close": 3.55,
      "turnover1430": 5.94,
      "float_mktcap_yi": 93.56,
-     "vol_ratio": 1.07
+     "vol_ratio": 1.07,
+     "p_next": 34.31,
+     "r_next": -2.0
     },
     {
      "code": "001314",
@@ -4807,7 +4879,9 @@
      "chg_close": 3.35,
      "turnover1430": 5.21,
      "float_mktcap_yi": 50.7,
-     "vol_ratio": 1.41
+     "vol_ratio": 1.41,
+     "p_next": 39.75,
+     "r_next": -2.45
     },
     {
      "code": "001232",
@@ -4820,7 +4894,9 @@
      "chg_close": 3.31,
      "turnover1430": 8.28,
      "float_mktcap_yi": 79.96,
-     "vol_ratio": 1.38
+     "vol_ratio": 1.38,
+     "p_next": 175.6,
+     "r_next": -3.05
     },
     {
      "code": "002310",
@@ -4833,7 +4909,9 @@
      "chg_close": 3.4,
      "turnover1430": 6.63,
      "float_mktcap_yi": 106.46,
-     "vol_ratio": 1.03
+     "vol_ratio": 1.03,
+     "p_next": 2.33,
+     "r_next": -4.12
     },
     {
      "code": "000593",
@@ -4846,7 +4924,9 @@
      "chg_close": 3.1,
      "turnover1430": 5.73,
      "float_mktcap_yi": 84.57,
-     "vol_ratio": 1.07
+     "vol_ratio": 1.07,
+     "p_next": 23.34,
+     "r_next": -1.27
     },
     {
      "code": "002045",
@@ -4859,7 +4939,9 @@
      "chg_close": 3.13,
      "turnover1430": 7.19,
      "float_mktcap_yi": 53.66,
-     "vol_ratio": 1.11
+     "vol_ratio": 1.11,
+     "p_next": 9.25,
+     "r_next": -3.34
     },
     {
      "code": "000533",
@@ -4872,7 +4954,9 @@
      "chg_close": 3.56,
      "turnover1430": 8.62,
      "float_mktcap_yi": 65.68,
-     "vol_ratio": 1.02
+     "vol_ratio": 1.02,
+     "p_next": 9.28,
+     "r_next": -3.03
     },
     {
      "code": "002249",
@@ -4885,7 +4969,9 @@
      "chg_close": 3.63,
      "turnover1430": 5.92,
      "float_mktcap_yi": 127.94,
-     "vol_ratio": 1.35
+     "vol_ratio": 1.35,
+     "p_next": 6.62,
+     "r_next": -3.22
     },
     {
      "code": "600088",
@@ -4898,7 +4984,9 @@
      "chg_close": 3.67,
      "turnover1430": 5.83,
      "float_mktcap_yi": 50.51,
-     "vol_ratio": 1.4
+     "vol_ratio": 1.4,
+     "p_next": 12.17,
+     "r_next": -3.87
     },
     {
      "code": "002292",
@@ -4911,7 +4999,9 @@
      "chg_close": 3.24,
      "turnover1430": 6.48,
      "float_mktcap_yi": 81.02,
-     "vol_ratio": 1.36
+     "vol_ratio": 1.36,
+     "p_next": 7.76,
+     "r_next": -2.63
     },
     {
      "code": "603687",
@@ -4924,7 +5014,9 @@
      "chg_close": 3.07,
      "turnover1430": 9.33,
      "float_mktcap_yi": 77.39,
-     "vol_ratio": 1.65
+     "vol_ratio": 1.65,
+     "p_next": 14.01,
+     "r_next": -0.5
     },
     {
      "code": "603166",
@@ -4937,7 +5029,9 @@
      "chg_close": 3.3,
      "turnover1430": 5.82,
      "float_mktcap_yi": 74.37,
-     "vol_ratio": 1.29
+     "vol_ratio": 1.29,
+     "p_next": 11.28,
+     "r_next": -2.25
     },
     {
      "code": "600693",
@@ -4950,7 +5044,9 @@
      "chg_close": 3.17,
      "turnover1430": 7.78,
      "float_mktcap_yi": 70.82,
-     "vol_ratio": 1.13
+     "vol_ratio": 1.13,
+     "p_next": 7.95,
+     "r_next": -2.21
     },
     {
      "code": "002580",
@@ -4963,7 +5059,9 @@
      "chg_close": 3.26,
      "turnover1430": 7.96,
      "float_mktcap_yi": 71.7,
-     "vol_ratio": 1.28
+     "vol_ratio": 1.28,
+     "p_next": 15.61,
+     "r_next": -1.27
     }
    ],
    "diag": {
@@ -4973,8 +5071,60 @@
     "band_3_5": 187,
     "band_turn": 27,
     "final": 24
-   }
+   },
+   "mean_r_next": -2.34,
+   "n_r_next": 24
   }
  ],
- "generated_at": "2026-11-30 14:37:38"
+ "generated_at": "2026-11-30 14:37:38",
+ "backfilled_at": "2026-12-01 11:39:28",
+ "test": {
+  "generated_at": "2026-12-01 11:39:29",
+  "universe": "site/data 面板（主板 ∩ 前收跌 ∩ 14:30涨）",
+  "cost_pct": 0.2,
+  "nmc_real_rows": 10903,
+  "nmc_total_rows": 114087,
+  "nmc_note": "流通市值：面板实测 10903 行；其余由 float_shares.json 的流通股本×当日价回推（近似）",
+  "full4": {
+   "days": 148,
+   "n": 759,
+   "alpha": -0.191,
+   "t": -0.81,
+   "raw": -0.2666,
+   "win": 46.4,
+   "day_win": 44.6,
+   "oos_days": 60,
+   "oos_alpha": 0.0193,
+   "oos_t": 0.05,
+   "need_days": 750
+  },
+  "pool": {
+   "days": 155,
+   "n": 1730,
+   "alpha": -0.2867,
+   "t": -2.37,
+   "raw": -0.3439,
+   "win": 45.8,
+   "day_win": 42.6,
+   "oos_days": 62,
+   "oos_alpha": -0.4563,
+   "oos_t": -2.22,
+   "need_days": 0
+  },
+  "forward": {
+   "days": 32,
+   "n": 279,
+   "mean": -0.08,
+   "mean_stock": -0.469,
+   "t": -0.14,
+   "win": 41.6,
+   "day_win": 40.6,
+   "need_days": 6854
+  },
+  "coverage": {
+   "real_pairs": 279,
+   "in_panel": 114,
+   "recall": 0.4086
+  }
+ }
 }
