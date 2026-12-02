@@ -203,6 +203,10 @@
   {
    "date": "2026-12-01",
    "passed": false
+  },
+  {
+   "date": "2026-12-02",
+   "passed": false
   }
  ]
 }
