@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-03",
+  "filled": false,
+  "total": 746,
+  "list_date": "2026-12-04"
+ },
+ {
   "date": "2026-12-02",
   "filled": true,
   "total": 1343,
