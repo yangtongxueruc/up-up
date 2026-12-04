@@ -1,50 +1,50 @@
 {
  "meta": {
-  "D": 158,
-  "N": 114341,
+  "D": 159,
+  "N": 115684,
   "start": "2026-04-10",
-  "end": "2026-12-01",
-  "zt_n": 4295,
-  "buy_n": 110046,
+  "end": "2026-12-02",
+  "zt_n": 4339,
+  "buy_n": 111345,
   "cost": 0.2,
   "zt_thr": 9.5,
-  "generated_at": "2026-12-03 10:42",
-  "elapsed": 0.8
+  "generated_at": "2026-12-04 10:50",
+  "elapsed": 0.7
  },
  "benchmark": [
   {
    "label": "① 全池（符合条件即买，含涨停）",
-   "days": 158,
-   "n": 114341,
-   "per_day": 723.7,
-   "day_mean": -0.048,
-   "cum_gross": -8.3,
-   "cum_net": -33.2,
-   "win": 43.9,
-   "payoff": 1.22,
-   "breakeven": 45.1
+   "days": 159,
+   "n": 115684,
+   "per_day": 727.6,
+   "day_mean": -0.041,
+   "cum_gross": -7.3,
+   "cum_net": -32.6,
+   "win": 44.2,
+   "payoff": 1.21,
+   "breakeven": 45.2
   },
   {
    "label": "② 可直买组（14:30 未涨停，市价可成交）",
-   "days": 158,
-   "n": 110046,
-   "per_day": 696.5,
-   "day_mean": -0.108,
-   "cum_gross": -16.6,
-   "cum_net": -39.2,
-   "win": 43.2,
+   "days": 159,
+   "n": 111345,
+   "per_day": 700.3,
+   "day_mean": -0.101,
+   "cum_gross": -15.6,
+   "cum_net": -38.7,
+   "win": 43.6,
    "payoff": 1.16,
    "breakeven": 46.4
   },
   {
    "label": "③ 14:30 涨停组（需挂单排队，非市价可得）",
-   "days": 158,
-   "n": 4295,
-   "per_day": 27.2,
-   "day_mean": 1.303,
-   "cum_gross": 642.7,
-   "cum_net": 443.5,
-   "win": 59.3,
+   "days": 159,
+   "n": 4339,
+   "per_day": 27.3,
+   "day_mean": 1.309,
+   "cum_gross": 659.4,
+   "cum_net": 454.6,
+   "win": 59.4,
    "payoff": 1.52,
    "breakeven": 39.7
   }
@@ -53,12 +53,12 @@
   "zt_share": 71.6
  },
  "forward": {
-  "checked_at": "2026-12-03 10:42",
-  "method": "时序holdout：前94天重新探索 → 后64天检验",
-  "best_oos_excess": -0.9,
-  "best_oos_pos_folds": "25/47",
+  "checked_at": "2026-12-04 10:50",
+  "method": "时序holdout：前95天重新探索 → 后64天检验",
+  "best_oos_excess": -1.5,
+  "best_oos_pos_folds": "25/48",
   "passed": false,
-  "verdict": "未通过前向检验（测试期超额-0.9pp≤0），不提升为主规则",
+  "verdict": "未通过前向检验（测试期超额-1.5pp≤0），不提升为主规则",
   "source": "validate_rule.forward_gate"
  },
  "rulesA": [
