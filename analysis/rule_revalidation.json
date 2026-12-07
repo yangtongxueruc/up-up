@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04 14:40",
+ "generated_at": "2026-12-07 10:50",
  "D": 160,
  "N": 116430,
  "start": "2026-04-10",
@@ -3301,5 +3301,5 @@
  ],
  "warnings": [],
  "registry_note": "rule_registry.json + decision_brief/regime_rules/discovered_rules 自动派生",
- "elapsed": 2.32
+ "elapsed": 4.31
 }

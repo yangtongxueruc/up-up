@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04 14:40",
+ "generated_at": "2026-12-07 10:49",
  "baseline": 43.0,
  "n": 116430,
  "best": null,
@@ -36,7 +36,7 @@
   "test_days": 64
  },
  "forward_validation": {
-  "checked_at": "2026-12-04 14:40",
+  "checked_at": "2026-12-07 10:49",
   "method": "时序holdout：前96天重新探索 → 后64天检验",
   "best_oos_excess": -1.6,
   "best_oos_pos_folds": "25/48",
