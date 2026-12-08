@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07 10:50",
+ "generated_at": "2026-12-08 10:49",
  "note": "14:30 涨停池(池内涨幅≥9.5%) → 收盘封住率(close_chg≥9.4)；由 seal_verify.py 生成，11:35 回填后自动追加最新一日",
  "days": {
   "2026-04-10": {
@@ -801,13 +801,18 @@
    "zt": 20,
    "seal": 20,
    "bomb": 0
+  },
+  "2026-12-04": {
+   "zt": 13,
+   "seal": 13,
+   "bomb": 0
   }
  },
  "stats": {
-  "days": 160,
-  "total_zt": 4361,
-  "total_seal": 4266,
-  "seal_rate_pct": 97.82,
-  "bomb_pct": 2.18
+  "days": 161,
+  "total_zt": 4374,
+  "total_seal": 4279,
+  "seal_rate_pct": 97.83,
+  "bomb_pct": 2.17
  }
 }
