@@ -22,64 +22,82 @@
   "note": "全市场独立筛选，与「前收跌 ∩ 14:30 上涨」主池近乎正交。历史期望未验证为正，按「前向验证」跟踪，不作为买入信号。"
  },
  "latest": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "members": [
    {
-    "code": "600120",
-    "sym": "sh600120",
-    "name": "浙江东方",
-    "prev": 4.6,
-    "p1430": 4.79,
-    "pclose": 4.77,
-    "chg1430": 4.13,
-    "chg_close": 3.7,
-    "turnover1430": 8.62,
-    "float_mktcap_yi": 163.26,
-    "vol_ratio": 4.21,
-    "p_next": 4.36,
-    "r_next": -8.98
+    "code": "002716",
+    "sym": "sz002716",
+    "name": "湖南白银",
+    "prev": 6.81,
+    "p1430": 7.13,
+    "pclose": 7.14,
+    "chg1430": 4.7,
+    "chg_close": 4.85,
+    "turnover1430": 6.02,
+    "float_mktcap_yi": 165.82,
+    "vol_ratio": 1.23
    },
    {
-    "code": "000860",
-    "sym": "sz000860",
-    "name": "顺鑫农业",
-    "prev": 11.99,
-    "p1430": 12.42,
-    "pclose": 12.38,
-    "chg1430": 3.59,
-    "chg_close": 3.25,
-    "turnover1430": 5.92,
-    "float_mktcap_yi": 91.83,
-    "vol_ratio": 1.82,
-    "p_next": 12.06,
-    "r_next": -2.9
+    "code": "002959",
+    "sym": "sz002959",
+    "name": "小熊电器",
+    "prev": 39.76,
+    "p1430": 41.52,
+    "pclose": 41.25,
+    "chg1430": 4.43,
+    "chg_close": 3.75,
+    "turnover1430": 8.79,
+    "float_mktcap_yi": 57.61,
+    "vol_ratio": 1.46
    },
    {
-    "code": "000506",
-    "sym": "sz000506",
-    "name": "招金黄金",
-    "prev": 12.82,
-    "p1430": 13.26,
-    "pclose": 13.23,
-    "chg1430": 3.43,
-    "chg_close": 3.2,
-    "turnover1430": 6.01,
-    "float_mktcap_yi": 122.96,
-    "vol_ratio": 1.24,
-    "p_next": 14.64,
-    "r_next": 10.41
+    "code": "000592",
+    "sym": "sz000592",
+    "name": "平潭发展",
+    "prev": 5.74,
+    "p1430": 5.98,
+    "pclose": 5.99,
+    "chg1430": 4.18,
+    "chg_close": 4.36,
+    "turnover1430": 5.93,
+    "float_mktcap_yi": 114.71,
+    "vol_ratio": 1.18
+   },
+   {
+    "code": "601086",
+    "sym": "sh601086",
+    "name": "国芳集团",
+    "prev": 10.42,
+    "p1430": 10.84,
+    "pclose": 10.89,
+    "chg1430": 4.03,
+    "chg_close": 4.51,
+    "turnover1430": 7.42,
+    "float_mktcap_yi": 72.53,
+    "vol_ratio": 1.18
+   },
+   {
+    "code": "600961",
+    "sym": "sh600961",
+    "name": "株冶集团",
+    "prev": 16.46,
+    "p1430": 17.09,
+    "pclose": 17.08,
+    "chg1430": 3.83,
+    "chg_close": 3.77,
+    "turnover1430": 5.51,
+    "float_mktcap_yi": 183.46,
+    "vol_ratio": 2.05
    }
   ],
   "diag": {
-   "all_a": 5581,
-   "base_n": 1148,
-   "fetched": 1147,
-   "band_3_5": 82,
-   "band_turn": 3,
-   "final": 3
-  },
-  "mean_r_next": -0.49,
-  "n_r_next": 3
+   "all_a": 5582,
+   "base_n": 1185,
+   "fetched": 1184,
+   "band_3_5": 331,
+   "band_turn": 19,
+   "final": 5
+  }
  },
  "history": [
   {
@@ -5329,57 +5347,85 @@
    },
    "mean_r_next": -0.49,
    "n_r_next": 3
+  },
+  {
+   "date": "2026-12-08",
+   "members": [
+    {
+     "code": "002716",
+     "sym": "sz002716",
+     "name": "湖南白银",
+     "prev": 6.81,
+     "p1430": 7.13,
+     "pclose": 7.14,
+     "chg1430": 4.7,
+     "chg_close": 4.85,
+     "turnover1430": 6.02,
+     "float_mktcap_yi": 165.82,
+     "vol_ratio": 1.23
+    },
+    {
+     "code": "002959",
+     "sym": "sz002959",
+     "name": "小熊电器",
+     "prev": 39.76,
+     "p1430": 41.52,
+     "pclose": 41.25,
+     "chg1430": 4.43,
+     "chg_close": 3.75,
+     "turnover1430": 8.79,
+     "float_mktcap_yi": 57.61,
+     "vol_ratio": 1.46
+    },
+    {
+     "code": "000592",
+     "sym": "sz000592",
+     "name": "平潭发展",
+     "prev": 5.74,
+     "p1430": 5.98,
+     "pclose": 5.99,
+     "chg1430": 4.18,
+     "chg_close": 4.36,
+     "turnover1430": 5.93,
+     "float_mktcap_yi": 114.71,
+     "vol_ratio": 1.18
+    },
+    {
+     "code": "601086",
+     "sym": "sh601086",
+     "name": "国芳集团",
+     "prev": 10.42,
+     "p1430": 10.84,
+     "pclose": 10.89,
+     "chg1430": 4.03,
+     "chg_close": 4.51,
+     "turnover1430": 7.42,
+     "float_mktcap_yi": 72.53,
+     "vol_ratio": 1.18
+    },
+    {
+     "code": "600961",
+     "sym": "sh600961",
+     "name": "株冶集团",
+     "prev": 16.46,
+     "p1430": 17.09,
+     "pclose": 17.08,
+     "chg1430": 3.83,
+     "chg_close": 3.77,
+     "turnover1430": 5.51,
+     "float_mktcap_yi": 183.46,
+     "vol_ratio": 2.05
+    }
+   ],
+   "diag": {
+    "all_a": 5582,
+    "base_n": 1185,
+    "fetched": 1184,
+    "band_3_5": 331,
+    "band_turn": 19,
+    "final": 5
+   }
   }
  ],
- "generated_at": "2026-12-07 14:33:15",
- "backfilled_at": "2026-12-08 11:40:34",
- "test": {
-  "generated_at": "2026-12-08 11:40:35",
-  "universe": "site/data 面板（主板 ∩ 前收跌 ∩ 14:30涨）",
-  "cost_pct": 0.2,
-  "nmc_real_rows": 14260,
-  "nmc_total_rows": 117444,
-  "nmc_note": "流通市值：面板实测 14260 行；其余由 float_shares.json 的流通股本×当日价回推（近似）",
-  "full4": {
-   "days": 152,
-   "n": 784,
-   "alpha": -0.1408,
-   "t": -0.6,
-   "raw": -0.2044,
-   "win": 46.8,
-   "day_win": 44.7,
-   "oos_days": 61,
-   "oos_alpha": 0.1402,
-   "oos_t": 0.32,
-   "need_days": 1561
-  },
-  "pool": {
-   "days": 159,
-   "n": 1786,
-   "alpha": -0.2684,
-   "t": -2.19,
-   "raw": -0.3146,
-   "win": 46.2,
-   "day_win": 42.8,
-   "oos_days": 64,
-   "oos_alpha": -0.4165,
-   "oos_t": -1.94,
-   "need_days": 0
-  },
-  "forward": {
-   "days": 37,
-   "n": 312,
-   "mean": -0.088,
-   "mean_stock": -0.374,
-   "t": -0.17,
-   "win": 43.6,
-   "day_win": 40.5,
-   "need_days": 5106
-  },
-  "coverage": {
-   "real_pairs": 312,
-   "in_panel": 128,
-   "recall": 0.4103
-  }
- }
+ "generated_at": "2026-12-08 14:45:01"
 }
