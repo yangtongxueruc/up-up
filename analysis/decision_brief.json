@@ -1,64 +1,64 @@
 {
  "meta": {
-  "D": 161,
-  "N": 116555,
+  "D": 162,
+  "N": 117444,
   "start": "2026-04-10",
-  "end": "2026-12-04",
-  "zt_n": 4372,
-  "buy_n": 112183,
+  "end": "2026-12-07",
+  "zt_n": 4405,
+  "buy_n": 113039,
   "cost": 0.2,
   "zt_thr": 9.5,
-  "generated_at": "2026-12-08 10:48",
-  "elapsed": 0.9
+  "generated_at": "2026-12-09 10:43",
+  "elapsed": 0.8
  },
  "benchmark": [
   {
    "label": "① 全池（符合条件即买，含涨停）",
-   "days": 161,
-   "n": 116555,
-   "per_day": 723.9,
-   "day_mean": -0.051,
-   "cum_gross": -8.9,
-   "cum_net": -34.0,
-   "win": 44.0,
+   "days": 162,
+   "n": 117444,
+   "per_day": 725.0,
+   "day_mean": -0.038,
+   "cum_gross": -7.0,
+   "cum_net": -32.8,
+   "win": 44.4,
    "payoff": 1.21,
    "breakeven": 45.2
   },
   {
    "label": "② 可直买组（14:30 未涨停，市价可成交）",
-   "days": 161,
-   "n": 112183,
-   "per_day": 696.8,
-   "day_mean": -0.11,
-   "cum_gross": -17.1,
-   "cum_net": -40.0,
-   "win": 43.4,
-   "payoff": 1.15,
-   "breakeven": 46.5
+   "days": 162,
+   "n": 113039,
+   "per_day": 697.8,
+   "day_mean": -0.097,
+   "cum_gross": -15.4,
+   "cum_net": -38.9,
+   "win": 43.8,
+   "payoff": 1.16,
+   "breakeven": 46.4
   },
   {
    "label": "③ 14:30 涨停组（需挂单排队，非市价可得）",
-   "days": 161,
-   "n": 4372,
+   "days": 162,
+   "n": 4405,
    "per_day": 27.2,
-   "day_mean": 1.279,
-   "cum_gross": 642.9,
-   "cum_net": 440.3,
-   "win": 59.2,
-   "payoff": 1.51,
-   "breakeven": 39.8
+   "day_mean": 1.285,
+   "cum_gross": 659.8,
+   "cum_net": 451.5,
+   "win": 59.1,
+   "payoff": 1.52,
+   "breakeven": 39.7
   }
  ],
  "mf": {
   "zt_share": 71.6
  },
  "forward": {
-  "checked_at": "2026-12-08 10:48",
-  "method": "时序holdout：前96天重新探索 → 后65天检验",
-  "best_oos_excess": -1.5,
-  "best_oos_pos_folds": "26/49",
+  "checked_at": "2026-12-09 10:42",
+  "method": "时序holdout：前97天重新探索 → 后65天检验",
+  "best_oos_excess": -2.0,
+  "best_oos_pos_folds": "25/49",
   "passed": false,
-  "verdict": "未通过前向检验（测试期超额-1.5pp≤0），不提升为主规则",
+  "verdict": "未通过前向检验（测试期超额-2.0pp≤0），不提升为主规则",
   "source": "validate_rule.forward_gate"
  },
  "rulesA": [
