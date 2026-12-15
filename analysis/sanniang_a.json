@@ -22,120 +22,107 @@
   "note": "全市场独立筛选，与「前收跌 ∩ 14:30 上涨」主池近乎正交。历史期望未验证为正，按「前向验证」跟踪，不作为买入信号。"
  },
  "latest": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "members": [
    {
-    "code": "603112",
-    "sym": "sh603112",
-    "name": "华翔股份",
-    "prev": 21.79,
-    "p1430": 22.88,
-    "pclose": 22.94,
-    "chg1430": 5.0,
-    "chg_close": 5.28,
-    "turnover1430": 7.94,
-    "float_mktcap_yi": 122.64,
-    "vol_ratio": 1.15
+    "code": "605011",
+    "sym": "sh605011",
+    "name": "杭州热电",
+    "prev": 17.56,
+    "p1430": 18.42,
+    "pclose": 18.28,
+    "chg1430": 4.9,
+    "chg_close": 4.1,
+    "turnover1430": 9.02,
+    "float_mktcap_yi": 73.3,
+    "vol_ratio": 4.47
    },
    {
-    "code": "600633",
-    "sym": "sh600633",
-    "name": "浙数文化",
-    "prev": 9.74,
-    "p1430": 10.2,
-    "pclose": 10.2,
-    "chg1430": 4.72,
-    "chg_close": 4.72,
-    "turnover1430": 5.34,
-    "float_mktcap_yi": 129.34,
-    "vol_ratio": 5.4
+    "code": "603286",
+    "sym": "sh603286",
+    "name": "日盈电子",
+    "prev": 56.8,
+    "p1430": 59.08,
+    "pclose": 58.82,
+    "chg1430": 4.01,
+    "chg_close": 3.56,
+    "turnover1430": 7.49,
+    "float_mktcap_yi": 68.79,
+    "vol_ratio": 2.01
    },
    {
-    "code": "603897",
-    "sym": "sh603897",
-    "name": "长城科技",
-    "prev": 24.83,
-    "p1430": 25.99,
-    "pclose": 25.95,
-    "chg1430": 4.67,
-    "chg_close": 4.51,
-    "turnover1430": 5.31,
-    "float_mktcap_yi": 53.59,
-    "vol_ratio": 1.67
+    "code": "603608",
+    "sym": "sh603608",
+    "name": "天创股份",
+    "prev": 22.44,
+    "p1430": 23.3,
+    "pclose": 23.34,
+    "chg1430": 3.83,
+    "chg_close": 4.01,
+    "turnover1430": 9.12,
+    "float_mktcap_yi": 99.2,
+    "vol_ratio": 1.41
    },
    {
-    "code": "603991",
-    "sym": "sh603991",
-    "name": "领先股份",
-    "prev": 125.09,
-    "p1430": 130.83,
-    "pclose": 130.64,
-    "chg1430": 4.59,
-    "chg_close": 4.44,
-    "turnover1430": 6.72,
-    "float_mktcap_yi": 117.03,
+    "code": "002048",
+    "sym": "sz002048",
+    "name": "宁波华翔",
+    "prev": 18.82,
+    "p1430": 19.52,
+    "pclose": 19.47,
+    "chg1430": 3.72,
+    "chg_close": 3.45,
+    "turnover1430": 5.83,
+    "float_mktcap_yi": 138.02,
+    "vol_ratio": 1.63
+   },
+   {
+    "code": "603666",
+    "sym": "sh603666",
+    "name": "亿嘉和",
+    "prev": 30.85,
+    "p1430": 31.88,
+    "pclose": 31.95,
+    "chg1430": 3.34,
+    "chg_close": 3.57,
+    "turnover1430": 7.1,
+    "float_mktcap_yi": 65.69,
+    "vol_ratio": 1.51
+   },
+   {
+    "code": "603998",
+    "sym": "sh603998",
+    "name": "方盛制药",
+    "prev": 11.63,
+    "p1430": 11.98,
+    "pclose": 11.97,
+    "chg1430": 3.01,
+    "chg_close": 2.92,
+    "turnover1430": 5.67,
+    "float_mktcap_yi": 52.47,
     "vol_ratio": 1.8
    },
    {
-    "code": "605577",
-    "sym": "sh605577",
-    "name": "龙版传媒",
-    "prev": 18.8,
-    "p1430": 19.48,
-    "pclose": 19.52,
-    "chg1430": 3.62,
-    "chg_close": 3.83,
-    "turnover1430": 9.54,
-    "float_mktcap_yi": 86.8,
-    "vol_ratio": 1.25
-   },
-   {
-    "code": "002208",
-    "sym": "sz002208",
-    "name": "合肥城建",
-    "prev": 7.39,
-    "p1430": 7.64,
-    "pclose": 7.65,
-    "chg1430": 3.38,
-    "chg_close": 3.52,
-    "turnover1430": 5.76,
-    "float_mktcap_yi": 61.43,
-    "vol_ratio": 1.32
-   },
-   {
-    "code": "002706",
-    "sym": "sz002706",
-    "name": "良信股份",
-    "prev": 8.22,
-    "p1430": 8.48,
-    "pclose": 8.49,
-    "chg1430": 3.16,
-    "chg_close": 3.28,
-    "turnover1430": 5.29,
-    "float_mktcap_yi": 77.59,
-    "vol_ratio": 3.48
-   },
-   {
-    "code": "002300",
-    "sym": "sz002300",
-    "name": "太阳电缆",
-    "prev": 6.8,
-    "p1430": 7.01,
-    "pclose": 7.01,
-    "chg1430": 3.09,
-    "chg_close": 3.09,
-    "turnover1430": 5.48,
-    "float_mktcap_yi": 50.63,
-    "vol_ratio": 2.08
+    "code": "002979",
+    "sym": "sz002979",
+    "name": "雷赛智能",
+    "prev": 51.32,
+    "p1430": 52.86,
+    "pclose": 52.75,
+    "chg1430": 3.0,
+    "chg_close": 2.79,
+    "turnover1430": 6.41,
+    "float_mktcap_yi": 119.49,
+    "vol_ratio": 1.23
    }
   ],
   "diag": {
    "all_a": 5581,
-   "base_n": 1197,
-   "fetched": 1196,
-   "band_3_5": 99,
-   "band_turn": 9,
-   "final": 8
+   "base_n": 1188,
+   "fetched": 1187,
+   "band_3_5": 34,
+   "band_turn": 8,
+   "final": 7
   }
  },
  "history": [
@@ -5746,7 +5733,9 @@
      "chg_close": 5.28,
      "turnover1430": 7.94,
      "float_mktcap_yi": 122.64,
-     "vol_ratio": 1.15
+     "vol_ratio": 1.15,
+     "p_next": 23.02,
+     "r_next": 0.61
     },
     {
      "code": "600633",
@@ -5759,7 +5748,9 @@
      "chg_close": 4.72,
      "turnover1430": 5.34,
      "float_mktcap_yi": 129.34,
-     "vol_ratio": 5.4
+     "vol_ratio": 5.4,
+     "p_next": 9.69,
+     "r_next": -5.0
     },
     {
      "code": "603897",
@@ -5772,7 +5763,9 @@
      "chg_close": 4.51,
      "turnover1430": 5.31,
      "float_mktcap_yi": 53.59,
-     "vol_ratio": 1.67
+     "vol_ratio": 1.67,
+     "p_next": 27.41,
+     "r_next": 5.46
     },
     {
      "code": "603991",
@@ -5785,7 +5778,9 @@
      "chg_close": 4.44,
      "turnover1430": 6.72,
      "float_mktcap_yi": 117.03,
-     "vol_ratio": 1.8
+     "vol_ratio": 1.8,
+     "p_next": 133.58,
+     "r_next": 2.1
     },
     {
      "code": "605577",
@@ -5798,7 +5793,9 @@
      "chg_close": 3.83,
      "turnover1430": 9.54,
      "float_mktcap_yi": 86.8,
-     "vol_ratio": 1.25
+     "vol_ratio": 1.25,
+     "p_next": 17.71,
+     "r_next": -9.09
     },
     {
      "code": "002208",
@@ -5811,7 +5808,9 @@
      "chg_close": 3.52,
      "turnover1430": 5.76,
      "float_mktcap_yi": 61.43,
-     "vol_ratio": 1.32
+     "vol_ratio": 1.32,
+     "p_next": 7.34,
+     "r_next": -3.93
     },
     {
      "code": "002706",
@@ -5824,7 +5823,9 @@
      "chg_close": 3.28,
      "turnover1430": 5.29,
      "float_mktcap_yi": 77.59,
-     "vol_ratio": 3.48
+     "vol_ratio": 3.48,
+     "p_next": 8.33,
+     "r_next": -1.77
     },
     {
      "code": "002300",
@@ -5837,7 +5838,9 @@
      "chg_close": 3.09,
      "turnover1430": 5.48,
      "float_mktcap_yi": 50.63,
-     "vol_ratio": 2.08
+     "vol_ratio": 2.08,
+     "p_next": 6.75,
+     "r_next": -3.71
     }
    ],
    "diag": {
@@ -5847,8 +5850,114 @@
     "band_3_5": 99,
     "band_turn": 9,
     "final": 8
+   },
+   "mean_r_next": -1.92,
+   "n_r_next": 8
+  },
+  {
+   "date": "2026-12-15",
+   "members": [
+    {
+     "code": "605011",
+     "sym": "sh605011",
+     "name": "杭州热电",
+     "prev": 17.56,
+     "p1430": 18.42,
+     "pclose": 18.28,
+     "chg1430": 4.9,
+     "chg_close": 4.1,
+     "turnover1430": 9.02,
+     "float_mktcap_yi": 73.3,
+     "vol_ratio": 4.47
+    },
+    {
+     "code": "603286",
+     "sym": "sh603286",
+     "name": "日盈电子",
+     "prev": 56.8,
+     "p1430": 59.08,
+     "pclose": 58.82,
+     "chg1430": 4.01,
+     "chg_close": 3.56,
+     "turnover1430": 7.49,
+     "float_mktcap_yi": 68.79,
+     "vol_ratio": 2.01
+    },
+    {
+     "code": "603608",
+     "sym": "sh603608",
+     "name": "天创股份",
+     "prev": 22.44,
+     "p1430": 23.3,
+     "pclose": 23.34,
+     "chg1430": 3.83,
+     "chg_close": 4.01,
+     "turnover1430": 9.12,
+     "float_mktcap_yi": 99.2,
+     "vol_ratio": 1.41
+    },
+    {
+     "code": "002048",
+     "sym": "sz002048",
+     "name": "宁波华翔",
+     "prev": 18.82,
+     "p1430": 19.52,
+     "pclose": 19.47,
+     "chg1430": 3.72,
+     "chg_close": 3.45,
+     "turnover1430": 5.83,
+     "float_mktcap_yi": 138.02,
+     "vol_ratio": 1.63
+    },
+    {
+     "code": "603666",
+     "sym": "sh603666",
+     "name": "亿嘉和",
+     "prev": 30.85,
+     "p1430": 31.88,
+     "pclose": 31.95,
+     "chg1430": 3.34,
+     "chg_close": 3.57,
+     "turnover1430": 7.1,
+     "float_mktcap_yi": 65.69,
+     "vol_ratio": 1.51
+    },
+    {
+     "code": "603998",
+     "sym": "sh603998",
+     "name": "方盛制药",
+     "prev": 11.63,
+     "p1430": 11.98,
+     "pclose": 11.97,
+     "chg1430": 3.01,
+     "chg_close": 2.92,
+     "turnover1430": 5.67,
+     "float_mktcap_yi": 52.47,
+     "vol_ratio": 1.8
+    },
+    {
+     "code": "002979",
+     "sym": "sz002979",
+     "name": "雷赛智能",
+     "prev": 51.32,
+     "p1430": 52.86,
+     "pclose": 52.75,
+     "chg1430": 3.0,
+     "chg_close": 2.79,
+     "turnover1430": 6.41,
+     "float_mktcap_yi": 119.49,
+     "vol_ratio": 1.23
+    }
+   ],
+   "diag": {
+    "all_a": 5581,
+    "base_n": 1188,
+    "fetched": 1187,
+    "band_3_5": 34,
+    "band_turn": 8,
+    "final": 7
    }
   }
  ],
- "generated_at": "2026-12-14 14:35:55"
+ "generated_at": "2026-12-15 14:33:09"
 }
