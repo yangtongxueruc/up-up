@@ -1,64 +1,64 @@
 {
  "meta": {
-  "D": 169,
-  "N": 122974,
+  "D": 170,
+  "N": 124372,
   "start": "2026-04-10",
-  "end": "2026-12-16",
-  "zt_n": 4554,
-  "buy_n": 118420,
+  "end": "2026-12-17",
+  "zt_n": 4581,
+  "buy_n": 119791,
   "cost": 0.2,
   "zt_thr": 9.5,
-  "generated_at": "2026-12-18 10:43",
+  "generated_at": "2026-12-21 10:44",
   "elapsed": 0.8
  },
  "benchmark": [
   {
    "label": "① 全池（符合条件即买，含涨停）",
-   "days": 169,
-   "n": 122974,
-   "per_day": 727.7,
-   "day_mean": -0.043,
+   "days": 170,
+   "n": 124372,
+   "per_day": 731.6,
+   "day_mean": -0.042,
    "cum_gross": -8.0,
-   "cum_net": -34.4,
-   "win": 43.7,
-   "payoff": 1.21,
-   "breakeven": 45.3
+   "cum_net": -34.6,
+   "win": 43.2,
+   "payoff": 1.23,
+   "breakeven": 44.8
   },
   {
    "label": "② 可直买组（14:30 未涨停，市价可成交）",
-   "days": 169,
-   "n": 118420,
-   "per_day": 700.7,
+   "days": 170,
+   "n": 119791,
+   "per_day": 704.7,
    "day_mean": -0.101,
    "cum_gross": -16.7,
-   "cum_net": -40.6,
-   "win": 43.2,
-   "payoff": 1.15,
-   "breakeven": 46.5
+   "cum_net": -40.7,
+   "win": 42.7,
+   "payoff": 1.17,
+   "breakeven": 46.0
   },
   {
    "label": "③ 14:30 涨停组（需挂单排队，非市价可得）",
-   "days": 169,
-   "n": 4554,
+   "days": 170,
+   "n": 4581,
    "per_day": 26.9,
-   "day_mean": 1.283,
+   "day_mean": 1.276,
    "cum_gross": 727.9,
-   "cum_net": 492.7,
-   "win": 58.7,
-   "payoff": 1.52,
-   "breakeven": 39.7
+   "cum_net": 491.5,
+   "win": 58.4,
+   "payoff": 1.54,
+   "breakeven": 39.4
   }
  ],
  "mf": {
   "zt_share": 71.6
  },
  "forward": {
-  "checked_at": "2026-12-18 10:43",
-  "method": "时序holdout：前101天重新探索 → 后68天检验",
-  "best_oos_excess": -2.5,
+  "checked_at": "2026-12-21 10:43",
+  "method": "时序holdout：前102天重新探索 → 后68天检验",
+  "best_oos_excess": -3.3,
   "best_oos_pos_folds": "24/52",
   "passed": false,
-  "verdict": "未通过前向检验（测试期超额-2.5pp≤0），不提升为主规则",
+  "verdict": "未通过前向检验（测试期超额-3.3pp≤0），不提升为主规则",
   "source": "validate_rule.forward_gate"
  },
  "rulesA": [
