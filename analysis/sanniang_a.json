@@ -35,7 +35,9 @@
     "chg_close": 4.64,
     "turnover1430": 7.1,
     "float_mktcap_yi": 73.56,
-    "vol_ratio": 1.54
+    "vol_ratio": 1.54,
+    "p_next": 6.28,
+    "r_next": -0.48
    },
    {
     "code": "000859",
@@ -48,7 +50,9 @@
     "chg_close": 4.19,
     "turnover1430": 5.08,
     "float_mktcap_yi": 68.99,
-    "vol_ratio": 3.39
+    "vol_ratio": 3.39,
+    "p_next": 7.8,
+    "r_next": 1.17
    },
    {
     "code": "000815",
@@ -61,7 +65,9 @@
     "chg_close": 3.34,
     "turnover1430": 7.92,
     "float_mktcap_yi": 99.14,
-    "vol_ratio": 2.06
+    "vol_ratio": 2.06,
+    "p_next": 14.54,
+    "r_next": 1.61
    }
   ],
   "diag": {
@@ -71,7 +77,9 @@
    "band_3_5": 22,
    "band_turn": 3,
    "final": 3
-  }
+  },
+  "mean_r_next": 0.77,
+  "n_r_next": 3
  },
  "history": [
   {
@@ -6071,7 +6079,9 @@
      "chg_close": 4.64,
      "turnover1430": 7.1,
      "float_mktcap_yi": 73.56,
-     "vol_ratio": 1.54
+     "vol_ratio": 1.54,
+     "p_next": 6.28,
+     "r_next": -0.48
     },
     {
      "code": "000859",
@@ -6084,7 +6094,9 @@
      "chg_close": 4.19,
      "turnover1430": 5.08,
      "float_mktcap_yi": 68.99,
-     "vol_ratio": 3.39
+     "vol_ratio": 3.39,
+     "p_next": 7.8,
+     "r_next": 1.17
     },
     {
      "code": "000815",
@@ -6097,7 +6109,9 @@
      "chg_close": 3.34,
      "turnover1430": 7.92,
      "float_mktcap_yi": 99.14,
-     "vol_ratio": 2.06
+     "vol_ratio": 2.06,
+     "p_next": 14.54,
+     "r_next": 1.61
     }
    ],
    "diag": {
@@ -6107,8 +6121,60 @@
     "band_3_5": 22,
     "band_turn": 3,
     "final": 3
-   }
+   },
+   "mean_r_next": 0.77,
+   "n_r_next": 3
   }
  ],
- "generated_at": "2026-12-18 14:41:08"
+ "generated_at": "2026-12-18 14:41:08",
+ "backfilled_at": "2026-12-21 11:39:08",
+ "test": {
+  "generated_at": "2026-12-21 11:39:09",
+  "universe": "site/data 面板（主板 ∩ 前收跌 ∩ 14:30涨）",
+  "cost_pct": 0.2,
+  "nmc_real_rows": 21704,
+  "nmc_total_rows": 124888,
+  "nmc_note": "流通市值：面板实测 21704 行；其余由 float_shares.json 的流通股本×当日价回推（近似）",
+  "full4": {
+   "days": 160,
+   "n": 825,
+   "alpha": -0.1235,
+   "t": -0.54,
+   "raw": -0.188,
+   "win": 45.6,
+   "day_win": 44.4,
+   "oos_days": 64,
+   "oos_alpha": 0.3118,
+   "oos_t": 0.76,
+   "need_days": 2004
+  },
+  "pool": {
+   "days": 168,
+   "n": 1902,
+   "alpha": -0.2336,
+   "t": -1.94,
+   "raw": -0.2795,
+   "win": 44.8,
+   "day_win": 42.9,
+   "oos_days": 68,
+   "oos_alpha": -0.2479,
+   "oos_t": -1.15,
+   "need_days": 11
+  },
+  "forward": {
+   "days": 45,
+   "n": 357,
+   "mean": -0.184,
+   "mean_stock": -0.396,
+   "t": -0.42,
+   "win": 43.7,
+   "day_win": 40.0,
+   "need_days": 958
+  },
+  "coverage": {
+   "real_pairs": 357,
+   "in_panel": 137,
+   "recall": 0.3838
+  }
+ }
 }
