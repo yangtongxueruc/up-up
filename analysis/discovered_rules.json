@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21 10:43",
+ "generated_at": "2026-12-22 10:35",
  "baseline": 43.4,
- "n": 124372,
+ "n": 124888,
  "best": null,
  "forward_gate": {
   "name": "换手≥3% 且 量比≤1.0 且 活跃度≥3",
@@ -23,25 +23,25 @@
    ]
   ],
   "train_excess": 3.3,
-  "test_n": 460,
-  "test_hr": 44.3,
-  "test_base": 47.6,
-  "oos_excess": -3.3,
-  "pos_days": 52,
-  "beat_days": 24,
+  "test_n": 468,
+  "test_hr": 44.7,
+  "test_base": 47.7,
+  "oos_excess": -3.1,
+  "pos_days": 53,
+  "beat_days": 25,
   "passed": false,
-  "reason": "测试期超额-3.3pp≤0",
+  "reason": "测试期超额-3.1pp≤0",
   "split": 102,
   "train_days": 102,
-  "test_days": 68
+  "test_days": 69
  },
  "forward_validation": {
-  "checked_at": "2026-12-21 10:43",
-  "method": "时序holdout：前102天重新探索 → 后68天检验",
-  "best_oos_excess": -3.3,
-  "best_oos_pos_folds": "24/52",
+  "checked_at": "2026-12-22 10:35",
+  "method": "时序holdout：前102天重新探索 → 后69天检验",
+  "best_oos_excess": -3.1,
+  "best_oos_pos_folds": "25/53",
   "passed": false,
-  "verdict": "未通过前向检验（测试期超额-3.3pp≤0），不提升为主规则",
+  "verdict": "未通过前向检验（测试期超额-3.1pp≤0），不提升为主规则",
   "source": "validate_rule.forward_gate"
  },
  "candidates": [
@@ -55,12 +55,12 @@
      5
     ]
    ],
-   "n": 15571,
-   "hr": 45.7,
+   "n": 15637,
+   "hr": 45.8,
    "mean_ret": -0.02,
-   "excess": 2.3,
-   "days_beat": 89,
-   "days_total": 170
+   "excess": 2.4,
+   "days_beat": 90,
+   "days_total": 171
   },
   {
    "name": "换手≥4%",
@@ -72,29 +72,12 @@
      4
     ]
    ],
-   "n": 21748,
-   "hr": 45.6,
+   "n": 21823,
+   "hr": 45.7,
    "mean_ret": -0.03,
    "excess": 2.2,
-   "days_beat": 93,
-   "days_total": 170
-  },
-  {
-   "name": "股价≥50",
-   "known": false,
-   "conds": [
-    [
-     "price",
-     ">=",
-     50
-    ]
-   ],
-   "n": 7566,
-   "hr": 45.6,
-   "mean_ret": 0.0,
-   "excess": 2.2,
-   "days_beat": 96,
-   "days_total": 169
+   "days_beat": 94,
+   "days_total": 171
   },
   {
    "name": "换手≥3%",
@@ -106,11 +89,28 @@
      3
     ]
    ],
-   "n": 31665,
-   "hr": 45.4,
+   "n": 31762,
+   "hr": 45.5,
    "mean_ret": -0.03,
+   "excess": 2.1,
+   "days_beat": 94,
+   "days_total": 171
+  },
+  {
+   "name": "股价≥50",
+   "known": false,
+   "conds": [
+    [
+     "price",
+     ">=",
+     50
+    ]
+   ],
+   "n": 7589,
+   "hr": 45.5,
+   "mean_ret": -0.0,
    "excess": 2.0,
-   "days_beat": 93,
+   "days_beat": 96,
    "days_total": 170
   },
   {
@@ -123,12 +123,12 @@
      4
     ]
    ],
-   "n": 47838,
+   "n": 47980,
    "hr": 45.3,
-   "mean_ret": -0.04,
+   "mean_ret": -0.03,
    "excess": 1.9,
-   "days_beat": 94,
-   "days_total": 170
+   "days_beat": 95,
+   "days_total": 171
   },
   {
    "name": "换手≥2%",
@@ -140,12 +140,12 @@
      2
     ]
    ],
-   "n": 50218,
+   "n": 50353,
    "hr": 44.7,
-   "mean_ret": -0.07,
+   "mean_ret": -0.06,
    "excess": 1.3,
-   "days_beat": 85,
-   "days_total": 170
+   "days_beat": 86,
+   "days_total": 171
   },
   {
    "name": "股价≥20",
@@ -157,12 +157,12 @@
      20
     ]
    ],
-   "n": 30628,
+   "n": 30716,
    "hr": 44.6,
    "mean_ret": -0.09,
-   "excess": 1.3,
+   "excess": 1.2,
    "days_beat": 106,
-   "days_total": 170
+   "days_total": 171
   },
   {
    "name": "振幅≥4%",
@@ -174,12 +174,12 @@
      4
     ]
    ],
-   "n": 55715,
+   "n": 55839,
    "hr": 44.3,
    "mean_ret": -0.1,
    "excess": 0.9,
-   "days_beat": 92,
-   "days_total": 170
+   "days_beat": 93,
+   "days_total": 171
   },
   {
    "name": "活跃度≥3",
@@ -191,12 +191,12 @@
      3
     ]
    ],
-   "n": 97579,
+   "n": 97942,
    "hr": 44.3,
-   "mean_ret": -0.1,
+   "mean_ret": -0.09,
    "excess": 0.9,
-   "days_beat": 96,
-   "days_total": 170
+   "days_beat": 97,
+   "days_total": 171
   },
   {
    "name": "换手≥3% 且 量比≤1.0 且 活跃度≥3",
@@ -218,12 +218,12 @@
      3
     ]
    ],
-   "n": 8115,
+   "n": 8123,
    "hr": 43.9,
-   "mean_ret": -0.17,
+   "mean_ret": -0.16,
    "excess": 0.5,
-   "days_beat": 81,
-   "days_total": 148
+   "days_beat": 82,
+   "days_total": 149
   },
   {
    "name": "振幅≥3%",
@@ -235,12 +235,12 @@
      3
     ]
    ],
-   "n": 78628,
+   "n": 78823,
    "hr": 43.8,
    "mean_ret": -0.12,
    "excess": 0.4,
-   "days_beat": 95,
-   "days_total": 170
+   "days_beat": 96,
+   "days_total": 171
   },
   {
    "name": "振幅≥2%",
@@ -252,12 +252,12 @@
      2
     ]
    ],
-   "n": 105658,
+   "n": 106015,
    "hr": 43.6,
    "mean_ret": -0.12,
    "excess": 0.2,
-   "days_beat": 90,
-   "days_total": 170
+   "days_beat": 91,
+   "days_total": 171
   },
   {
    "name": "换手≥1%",
@@ -269,12 +269,39 @@
      1
     ]
    ],
-   "n": 87186,
+   "n": 87428,
    "hr": 43.5,
    "mean_ret": -0.12,
    "excess": 0.1,
-   "days_beat": 94,
-   "days_total": 170
+   "days_beat": 95,
+   "days_total": 171
+  },
+  {
+   "name": "涨幅≤0.3% 且 换手≥3% 且 股价≤20",
+   "known": false,
+   "conds": [
+    [
+     "chg",
+     "<=",
+     0.3
+    ],
+    [
+     "turnover",
+     ">=",
+     3
+    ],
+    [
+     "price",
+     "<=",
+     20
+    ]
+   ],
+   "n": 913,
+   "hr": 43.4,
+   "mean_ret": -0.46,
+   "excess": -0.1,
+   "days_beat": 67,
+   "days_total": 127
   },
   {
    "name": "股价≤20",
@@ -286,12 +313,12 @@
      20
     ]
    ],
-   "n": 93767,
+   "n": 94195,
    "hr": 43.0,
    "mean_ret": -0.13,
    "excess": -0.4,
-   "days_beat": 64,
-   "days_total": 170
+   "days_beat": 65,
+   "days_total": 171
   },
   {
    "name": "换手≥3% 且 量比≤1.0 且 活跃度≥3 且 股价≤20",
@@ -318,39 +345,12 @@
      20
     ]
    ],
-   "n": 4982,
+   "n": 4990,
    "hr": 43.0,
    "mean_ret": -0.23,
    "excess": -0.4,
-   "days_beat": 79,
-   "days_total": 147
-  },
-  {
-   "name": "涨幅≤0.3% 且 换手≥3% 且 股价≤20",
-   "known": false,
-   "conds": [
-    [
-     "chg",
-     "<=",
-     0.3
-    ],
-    [
-     "turnover",
-     ">=",
-     3
-    ],
-    [
-     "price",
-     "<=",
-     20
-    ]
-   ],
-   "n": 904,
-   "hr": 42.8,
-   "mean_ret": -0.49,
-   "excess": -0.6,
-   "days_beat": 66,
-   "days_total": 126
+   "days_beat": 80,
+   "days_total": 148
   },
   {
    "name": "涨幅≤0.6% 且 换手≥3%",
@@ -367,29 +367,12 @@
      3
     ]
    ],
-   "n": 3207,
-   "hr": 42.5,
-   "mean_ret": -0.33,
-   "excess": -0.9,
-   "days_beat": 81,
-   "days_total": 163
-  },
-  {
-   "name": "股价≤10",
-   "known": false,
-   "conds": [
-    [
-     "price",
-     "<=",
-     10
-    ]
-   ],
-   "n": 58267,
-   "hr": 42.1,
-   "mean_ret": -0.14,
-   "excess": -1.3,
-   "days_beat": 58,
-   "days_total": 170
+   "n": 3223,
+   "hr": 42.8,
+   "mean_ret": -0.32,
+   "excess": -0.7,
+   "days_beat": 82,
+   "days_total": 164
   },
   {
    "name": "涨幅≤0.3%",
@@ -401,12 +384,29 @@
      0.3
     ]
    ],
-   "n": 12068,
-   "hr": 41.9,
-   "mean_ret": -0.25,
-   "excess": -1.5,
-   "days_beat": 85,
-   "days_total": 170
+   "n": 12185,
+   "hr": 42.1,
+   "mean_ret": -0.24,
+   "excess": -1.3,
+   "days_beat": 86,
+   "days_total": 171
+  },
+  {
+   "name": "股价≤10",
+   "known": false,
+   "conds": [
+    [
+     "price",
+     "<=",
+     10
+    ]
+   ],
+   "n": 58562,
+   "hr": 42.2,
+   "mean_ret": -0.14,
+   "excess": -1.3,
+   "days_beat": 59,
+   "days_total": 171
   },
   {
    "name": "涨幅≤0.3% 且 换手≥2%",
@@ -423,12 +423,12 @@
      2
     ]
    ],
-   "n": 2808,
-   "hr": 41.9,
-   "mean_ret": -0.34,
-   "excess": -1.5,
-   "days_beat": 72,
-   "days_total": 158
+   "n": 2821,
+   "hr": 42.1,
+   "mean_ret": -0.32,
+   "excess": -1.3,
+   "days_beat": 73,
+   "days_total": 159
   },
   {
    "name": "涨幅≤0.6% 且 换手≥2% 且 振幅≥3%",
@@ -450,51 +450,12 @@
      3
     ]
    ],
-   "n": 4428,
-   "hr": 41.7,
-   "mean_ret": -0.33,
-   "excess": -1.7,
-   "days_beat": 74,
-   "days_total": 163
-  },
-  {
-   "name": "涨幅≤1.0% 且 换手≥2%",
-   "known": false,
-   "conds": [
-    [
-     "chg",
-     "<=",
-     1.0
-    ],
-    [
-     "turnover",
-     ">=",
-     2
-    ]
-   ],
-   "n": 10647,
-   "hr": 41.5,
-   "mean_ret": -0.29,
-   "excess": -1.8,
-   "days_beat": 77,
-   "days_total": 169
-  },
-  {
-   "name": "涨幅≤0.6%",
-   "known": false,
-   "conds": [
-    [
-     "chg",
-     "<=",
-     0.6
-    ]
-   ],
-   "n": 26626,
-   "hr": 41.5,
-   "mean_ret": -0.24,
-   "excess": -1.9,
-   "days_beat": 82,
-   "days_total": 170
+   "n": 4446,
+   "hr": 41.9,
+   "mean_ret": -0.32,
+   "excess": -1.5,
+   "days_beat": 75,
+   "days_total": 164
   },
   {
    "name": "涨幅≤0.6% 且 换手≥2% 且 活跃度≥3",
@@ -516,12 +477,34 @@
      3
     ]
    ],
-   "n": 5926,
-   "hr": 41.5,
-   "mean_ret": -0.32,
-   "excess": -1.9,
-   "days_beat": 75,
-   "days_total": 165
+   "n": 5951,
+   "hr": 41.7,
+   "mean_ret": -0.31,
+   "excess": -1.7,
+   "days_beat": 76,
+   "days_total": 166
+  },
+  {
+   "name": "涨幅≤1.0% 且 换手≥2%",
+   "known": false,
+   "conds": [
+    [
+     "chg",
+     "<=",
+     1.0
+    ],
+    [
+     "turnover",
+     ">=",
+     2
+    ]
+   ],
+   "n": 10693,
+   "hr": 41.7,
+   "mean_ret": -0.28,
+   "excess": -1.7,
+   "days_beat": 78,
+   "days_total": 170
   },
   {
    "name": "涨幅≤0.6% 且 换手≥2% 且 振幅≥3% 且 股价≤20",
@@ -548,12 +531,29 @@
      20
     ]
    ],
-   "n": 2921,
-   "hr": 41.5,
-   "mean_ret": -0.33,
-   "excess": -1.9,
-   "days_beat": 69,
-   "days_total": 159
+   "n": 2936,
+   "hr": 41.7,
+   "mean_ret": -0.32,
+   "excess": -1.7,
+   "days_beat": 70,
+   "days_total": 160
+  },
+  {
+   "name": "涨幅≤0.6%",
+   "known": false,
+   "conds": [
+    [
+     "chg",
+     "<=",
+     0.6
+    ]
+   ],
+   "n": 26848,
+   "hr": 41.6,
+   "mean_ret": -0.23,
+   "excess": -1.8,
+   "days_beat": 83,
+   "days_total": 171
   }
  ]
 }
