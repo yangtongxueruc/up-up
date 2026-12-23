@@ -22,109 +22,69 @@
   "note": "全市场独立筛选，与「前收跌 ∩ 14:30 上涨」主池近乎正交。历史期望未验证为正，按「前向验证」跟踪，不作为买入信号。"
  },
  "latest": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "members": [
    {
-    "code": "605188",
-    "sym": "sh605188",
-    "name": "国光连锁",
-    "prev": 11.52,
-    "p1430": 12.05,
-    "pclose": 12.26,
-    "chg1430": 4.6,
-    "chg_close": 6.42,
-    "turnover1430": 6.02,
-    "float_mktcap_yi": 62.26,
-    "vol_ratio": 1.94,
-    "p_next": 12.51,
-    "r_next": 3.82
+    "code": "002681",
+    "sym": "sz002681",
+    "name": "奋达科技",
+    "prev": 4.68,
+    "p1430": 4.89,
+    "pclose": 4.88,
+    "chg1430": 4.49,
+    "chg_close": 4.27,
+    "turnover1430": 8.36,
+    "float_mktcap_yi": 76.56,
+    "vol_ratio": 2.14
    },
    {
-    "code": "600259",
-    "sym": "sh600259",
-    "name": "中稀有色",
-    "prev": 56.39,
-    "p1430": 58.83,
-    "pclose": 58.54,
-    "chg1430": 4.33,
-    "chg_close": 3.81,
-    "turnover1430": 5.62,
-    "float_mktcap_yi": 197.08,
-    "vol_ratio": 2.26,
-    "p_next": 57.77,
-    "r_next": -1.8
+    "code": "603078",
+    "sym": "sh603078",
+    "name": "江化微",
+    "prev": 24.92,
+    "p1430": 25.94,
+    "pclose": 25.96,
+    "chg1430": 4.09,
+    "chg_close": 4.17,
+    "turnover1430": 8.33,
+    "float_mktcap_yi": 100.19,
+    "vol_ratio": 2.25
    },
    {
-    "code": "002289",
-    "sym": "sz002289",
-    "name": "宇顺电子",
-    "prev": 23.18,
-    "p1430": 24.18,
-    "pclose": 24.1,
-    "chg1430": 4.31,
-    "chg_close": 3.97,
-    "turnover1430": 5.49,
-    "float_mktcap_yi": 66.03,
-    "vol_ratio": 5.37,
-    "p_next": 22.0,
-    "r_next": -9.02
+    "code": "601086",
+    "sym": "sh601086",
+    "name": "国芳集团",
+    "prev": 11.01,
+    "p1430": 11.41,
+    "pclose": 11.44,
+    "chg1430": 3.63,
+    "chg_close": 3.91,
+    "turnover1430": 9.51,
+    "float_mktcap_yi": 76.19,
+    "vol_ratio": 1.22
    },
    {
-    "code": "603926",
-    "sym": "sh603926",
-    "name": "铁流股份",
-    "prev": 27.2,
-    "p1430": 28.36,
-    "pclose": 28.42,
-    "chg1430": 4.26,
-    "chg_close": 4.49,
+    "code": "002139",
+    "sym": "sz002139",
+    "name": "拓邦股份",
+    "prev": 11.58,
+    "p1430": 11.94,
+    "pclose": 11.94,
+    "chg1430": 3.11,
+    "chg_close": 3.11,
     "turnover1430": 9.96,
-    "float_mktcap_yi": 65.47,
-    "vol_ratio": 1.35,
-    "p_next": 28.24,
-    "r_next": -0.42
-   },
-   {
-    "code": "001232",
-    "sym": "sz001232",
-    "name": "嘉立创",
-    "prev": 192.98,
-    "p1430": 200.18,
-    "pclose": 200.1,
-    "chg1430": 3.73,
-    "chg_close": 3.69,
-    "turnover1430": 6.37,
-    "float_mktcap_yi": 88.44,
-    "vol_ratio": 1.02,
-    "p_next": 193.6,
-    "r_next": -3.29
-   },
-   {
-    "code": "603809",
-    "sym": "sh603809",
-    "name": "豪能股份",
-    "prev": 9.83,
-    "p1430": 10.19,
-    "pclose": 10.19,
-    "chg1430": 3.66,
-    "chg_close": 3.66,
-    "turnover1430": 6.5,
-    "float_mktcap_yi": 93.87,
-    "vol_ratio": 1.24,
-    "p_next": 10.63,
-    "r_next": 4.32
+    "float_mktcap_yi": 127.03,
+    "vol_ratio": 1.65
    }
   ],
   "diag": {
-   "all_a": 5582,
-   "base_n": 1181,
-   "fetched": 1179,
-   "band_3_5": 24,
-   "band_turn": 6,
-   "final": 6
-  },
-  "mean_r_next": -1.06,
-  "n_r_next": 6
+   "all_a": 5583,
+   "base_n": 1170,
+   "fetched": 1168,
+   "band_3_5": 16,
+   "band_turn": 4,
+   "final": 4
+  }
  },
  "history": [
   {
@@ -6514,57 +6474,72 @@
    },
    "mean_r_next": -1.06,
    "n_r_next": 6
+  },
+  {
+   "date": "2026-12-23",
+   "members": [
+    {
+     "code": "002681",
+     "sym": "sz002681",
+     "name": "奋达科技",
+     "prev": 4.68,
+     "p1430": 4.89,
+     "pclose": 4.88,
+     "chg1430": 4.49,
+     "chg_close": 4.27,
+     "turnover1430": 8.36,
+     "float_mktcap_yi": 76.56,
+     "vol_ratio": 2.14
+    },
+    {
+     "code": "603078",
+     "sym": "sh603078",
+     "name": "江化微",
+     "prev": 24.92,
+     "p1430": 25.94,
+     "pclose": 25.96,
+     "chg1430": 4.09,
+     "chg_close": 4.17,
+     "turnover1430": 8.33,
+     "float_mktcap_yi": 100.19,
+     "vol_ratio": 2.25
+    },
+    {
+     "code": "601086",
+     "sym": "sh601086",
+     "name": "国芳集团",
+     "prev": 11.01,
+     "p1430": 11.41,
+     "pclose": 11.44,
+     "chg1430": 3.63,
+     "chg_close": 3.91,
+     "turnover1430": 9.51,
+     "float_mktcap_yi": 76.19,
+     "vol_ratio": 1.22
+    },
+    {
+     "code": "002139",
+     "sym": "sz002139",
+     "name": "拓邦股份",
+     "prev": 11.58,
+     "p1430": 11.94,
+     "pclose": 11.94,
+     "chg1430": 3.11,
+     "chg_close": 3.11,
+     "turnover1430": 9.96,
+     "float_mktcap_yi": 127.03,
+     "vol_ratio": 1.65
+    }
+   ],
+   "diag": {
+    "all_a": 5583,
+    "base_n": 1170,
+    "fetched": 1168,
+    "band_3_5": 16,
+    "band_turn": 4,
+    "final": 4
+   }
   }
  ],
- "generated_at": "2026-12-22 14:47:17",
- "backfilled_at": "2026-12-23 11:38:26",
- "test": {
-  "generated_at": "2026-12-23 11:38:27",
-  "universe": "site/data 面板（主板 ∩ 前收跌 ∩ 14:30涨）",
-  "cost_pct": 0.2,
-  "nmc_real_rows": 23605,
-  "nmc_total_rows": 126789,
-  "nmc_note": "流通市值：面板实测 23605 行；其余由 float_shares.json 的流通股本×当日价回推（近似）",
-  "full4": {
-   "days": 162,
-   "n": 848,
-   "alpha": -0.1915,
-   "t": -0.83,
-   "raw": -0.2615,
-   "win": 44.5,
-   "day_win": 43.8,
-   "oos_days": 65,
-   "oos_alpha": 0.1624,
-   "oos_t": 0.38,
-   "need_days": 778
-  },
-  "pool": {
-   "days": 170,
-   "n": 1942,
-   "alpha": -0.2813,
-   "t": -2.25,
-   "raw": -0.3327,
-   "win": 44.1,
-   "day_win": 42.4,
-   "oos_days": 68,
-   "oos_alpha": -0.3991,
-   "oos_t": -1.71,
-   "need_days": 0
-  },
-  "forward": {
-   "days": 47,
-   "n": 378,
-   "mean": -0.28,
-   "mean_stock": -0.542,
-   "t": -0.66,
-   "win": 41.8,
-   "day_win": 38.3,
-   "need_days": 384
-  },
-  "coverage": {
-   "real_pairs": 378,
-   "in_panel": 150,
-   "recall": 0.3968
-  }
- }
+ "generated_at": "2026-12-23 14:32:55"
 }
