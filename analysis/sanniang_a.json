@@ -22,94 +22,69 @@
   "note": "全市场独立筛选，与「前收跌 ∩ 14:30 上涨」主池近乎正交。历史期望未验证为正，按「前向验证」跟踪，不作为买入信号。"
  },
  "latest": {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "members": [
    {
-    "code": "603383",
-    "sym": "sh603383",
-    "name": "顶点软件",
-    "prev": 28.48,
-    "p1430": 29.9,
-    "pclose": 30.01,
-    "chg1430": 4.99,
-    "chg_close": 5.37,
-    "turnover1430": 5.68,
-    "float_mktcap_yi": 61.67,
-    "vol_ratio": 2.12,
-    "p_next": 28.39,
-    "r_next": -5.05
+    "code": "002122",
+    "sym": "sz002122",
+    "name": "汇洲智能",
+    "prev": 2.65,
+    "p1430": 2.75,
+    "pclose": 2.76,
+    "chg1430": 3.77,
+    "chg_close": 4.15,
+    "turnover1430": 5.15,
+    "float_mktcap_yi": 54.84,
+    "vol_ratio": 1.46
    },
    {
-    "code": "003010",
-    "sym": "sz003010",
-    "name": "若羽臣",
-    "prev": 26.01,
-    "p1430": 27.27,
-    "pclose": 27.21,
-    "chg1430": 4.84,
-    "chg_close": 4.61,
-    "turnover1430": 5.12,
-    "float_mktcap_yi": 61.53,
-    "vol_ratio": 1.23,
-    "p_next": 26.92,
-    "r_next": -1.28
+    "code": "002980",
+    "sym": "sz002980",
+    "name": "华盛昌",
+    "prev": 54.0,
+    "p1430": 55.91,
+    "pclose": 55.94,
+    "chg1430": 3.54,
+    "chg_close": 3.59,
+    "turnover1430": 5.65,
+    "float_mktcap_yi": 56.58,
+    "vol_ratio": 1.24
+   },
+   {
+    "code": "600722",
+    "sym": "sh600722",
+    "name": "金牛化工",
+    "prev": 11.03,
+    "p1430": 11.39,
+    "pclose": 11.41,
+    "chg1430": 3.26,
+    "chg_close": 3.45,
+    "turnover1430": 10.0,
+    "float_mktcap_yi": 77.69,
+    "vol_ratio": 1.69
    },
    {
     "code": "002733",
     "sym": "sz002733",
     "name": "雄韬股份",
-    "prev": 13.91,
-    "p1430": 14.46,
-    "pclose": 14.47,
-    "chg1430": 3.95,
-    "chg_close": 4.03,
-    "turnover1430": 5.82,
-    "float_mktcap_yi": 53.41,
-    "vol_ratio": 4.39,
-    "p_next": 14.86,
-    "r_next": 2.77
-   },
-   {
-    "code": "600619",
-    "sym": "sh600619",
-    "name": "海立股份",
-    "prev": 13.95,
-    "p1430": 14.42,
-    "pclose": 14.38,
-    "chg1430": 3.37,
-    "chg_close": 3.08,
-    "turnover1430": 6.28,
-    "float_mktcap_yi": 113.4,
-    "vol_ratio": 1.74,
-    "p_next": 14.56,
-    "r_next": 0.97
-   },
-   {
-    "code": "600259",
-    "sym": "sh600259",
-    "name": "中稀有色",
-    "prev": 54.02,
-    "p1430": 55.64,
-    "pclose": 55.54,
-    "chg1430": 3.0,
-    "chg_close": 2.81,
-    "turnover1430": 5.79,
-    "float_mktcap_yi": 186.89,
-    "vol_ratio": 1.54,
-    "p_next": 57.1,
-    "r_next": 2.62
+    "prev": 14.49,
+    "p1430": 14.94,
+    "pclose": 14.92,
+    "chg1430": 3.11,
+    "chg_close": 2.97,
+    "turnover1430": 9.38,
+    "float_mktcap_yi": 54.92,
+    "vol_ratio": 4.14
    }
   ],
   "diag": {
    "all_a": 5584,
-   "base_n": 1142,
-   "fetched": 1141,
-   "band_3_5": 17,
-   "band_turn": 5,
-   "final": 5
-  },
-  "mean_r_next": 0.01,
-  "n_r_next": 5
+   "base_n": 1132,
+   "fetched": 1131,
+   "band_3_5": 37,
+   "band_turn": 4,
+   "final": 4
+  }
  },
  "history": [
   {
@@ -6784,57 +6759,72 @@
    },
    "mean_r_next": 0.01,
    "n_r_next": 5
+  },
+  {
+   "date": "2026-12-28",
+   "members": [
+    {
+     "code": "002122",
+     "sym": "sz002122",
+     "name": "汇洲智能",
+     "prev": 2.65,
+     "p1430": 2.75,
+     "pclose": 2.76,
+     "chg1430": 3.77,
+     "chg_close": 4.15,
+     "turnover1430": 5.15,
+     "float_mktcap_yi": 54.84,
+     "vol_ratio": 1.46
+    },
+    {
+     "code": "002980",
+     "sym": "sz002980",
+     "name": "华盛昌",
+     "prev": 54.0,
+     "p1430": 55.91,
+     "pclose": 55.94,
+     "chg1430": 3.54,
+     "chg_close": 3.59,
+     "turnover1430": 5.65,
+     "float_mktcap_yi": 56.58,
+     "vol_ratio": 1.24
+    },
+    {
+     "code": "600722",
+     "sym": "sh600722",
+     "name": "金牛化工",
+     "prev": 11.03,
+     "p1430": 11.39,
+     "pclose": 11.41,
+     "chg1430": 3.26,
+     "chg_close": 3.45,
+     "turnover1430": 10.0,
+     "float_mktcap_yi": 77.69,
+     "vol_ratio": 1.69
+    },
+    {
+     "code": "002733",
+     "sym": "sz002733",
+     "name": "雄韬股份",
+     "prev": 14.49,
+     "p1430": 14.94,
+     "pclose": 14.92,
+     "chg1430": 3.11,
+     "chg_close": 2.97,
+     "turnover1430": 9.38,
+     "float_mktcap_yi": 54.92,
+     "vol_ratio": 4.14
+    }
+   ],
+   "diag": {
+    "all_a": 5584,
+    "base_n": 1132,
+    "fetched": 1131,
+    "band_3_5": 37,
+    "band_turn": 4,
+    "final": 4
+   }
   }
  ],
- "generated_at": "2026-12-25 14:39:06",
- "backfilled_at": "2026-12-28 11:38:39",
- "test": {
-  "generated_at": "2026-12-28 11:38:40",
-  "universe": "site/data 面板（主板 ∩ 前收跌 ∩ 14:30涨）",
-  "cost_pct": 0.2,
-  "nmc_real_rows": 25264,
-  "nmc_total_rows": 128448,
-  "nmc_note": "流通市值：面板实测 25264 行；其余由 float_shares.json 的流通股本×当日价回推（近似）",
-  "full4": {
-   "days": 165,
-   "n": 860,
-   "alpha": -0.1633,
-   "t": -0.72,
-   "raw": -0.2489,
-   "win": 44.5,
-   "day_win": 43.6,
-   "oos_days": 66,
-   "oos_alpha": 0.172,
-   "oos_t": 0.4,
-   "need_days": 1110
-  },
-  "pool": {
-   "days": 173,
-   "n": 1965,
-   "alpha": -0.281,
-   "t": -2.29,
-   "raw": -0.3475,
-   "win": 44.0,
-   "day_win": 42.2,
-   "oos_days": 70,
-   "oos_alpha": -0.4205,
-   "oos_t": -1.86,
-   "need_days": 0
-  },
-  "forward": {
-   "days": 50,
-   "n": 394,
-   "mean": -0.264,
-   "mean_stock": -0.531,
-   "t": -0.66,
-   "win": 41.9,
-   "day_win": 40.0,
-   "need_days": 407
-  },
-  "coverage": {
-   "real_pairs": 394,
-   "in_panel": 163,
-   "recall": 0.4137
-  }
- }
+ "generated_at": "2026-12-28 14:47:29"
 }
