@@ -35,7 +35,9 @@
     "chg_close": 4.15,
     "turnover1430": 5.15,
     "float_mktcap_yi": 54.84,
-    "vol_ratio": 1.46
+    "vol_ratio": 1.46,
+    "p_next": 2.81,
+    "r_next": 2.18
    },
    {
     "code": "002980",
@@ -48,7 +50,9 @@
     "chg_close": 3.59,
     "turnover1430": 5.65,
     "float_mktcap_yi": 56.58,
-    "vol_ratio": 1.24
+    "vol_ratio": 1.24,
+    "p_next": 56.63,
+    "r_next": 1.29
    },
    {
     "code": "600722",
@@ -61,7 +65,9 @@
     "chg_close": 3.45,
     "turnover1430": 10.0,
     "float_mktcap_yi": 77.69,
-    "vol_ratio": 1.69
+    "vol_ratio": 1.69,
+    "p_next": 11.51,
+    "r_next": 1.05
    },
    {
     "code": "002733",
@@ -74,7 +80,9 @@
     "chg_close": 2.97,
     "turnover1430": 9.38,
     "float_mktcap_yi": 54.92,
-    "vol_ratio": 4.14
+    "vol_ratio": 4.14,
+    "p_next": 13.63,
+    "r_next": -8.77
    }
   ],
   "diag": {
@@ -84,7 +92,9 @@
    "band_3_5": 37,
    "band_turn": 4,
    "final": 4
-  }
+  },
+  "mean_r_next": -1.06,
+  "n_r_next": 4
  },
  "history": [
   {
@@ -6774,7 +6784,9 @@
      "chg_close": 4.15,
      "turnover1430": 5.15,
      "float_mktcap_yi": 54.84,
-     "vol_ratio": 1.46
+     "vol_ratio": 1.46,
+     "p_next": 2.81,
+     "r_next": 2.18
     },
     {
      "code": "002980",
@@ -6787,7 +6799,9 @@
      "chg_close": 3.59,
      "turnover1430": 5.65,
      "float_mktcap_yi": 56.58,
-     "vol_ratio": 1.24
+     "vol_ratio": 1.24,
+     "p_next": 56.63,
+     "r_next": 1.29
     },
     {
      "code": "600722",
@@ -6800,7 +6814,9 @@
      "chg_close": 3.45,
      "turnover1430": 10.0,
      "float_mktcap_yi": 77.69,
-     "vol_ratio": 1.69
+     "vol_ratio": 1.69,
+     "p_next": 11.51,
+     "r_next": 1.05
     },
     {
      "code": "002733",
@@ -6813,7 +6829,9 @@
      "chg_close": 2.97,
      "turnover1430": 9.38,
      "float_mktcap_yi": 54.92,
-     "vol_ratio": 4.14
+     "vol_ratio": 4.14,
+     "p_next": 13.63,
+     "r_next": -8.77
     }
    ],
    "diag": {
@@ -6823,8 +6841,60 @@
     "band_3_5": 37,
     "band_turn": 4,
     "final": 4
-   }
+   },
+   "mean_r_next": -1.06,
+   "n_r_next": 4
   }
  ],
- "generated_at": "2026-12-28 14:47:29"
+ "generated_at": "2026-12-28 14:47:29",
+ "backfilled_at": "2026-12-29 11:39:04",
+ "test": {
+  "generated_at": "2026-12-29 11:39:05",
+  "universe": "site/data 面板（主板 ∩ 前收跌 ∩ 14:30涨）",
+  "cost_pct": 0.2,
+  "nmc_real_rows": 26094,
+  "nmc_total_rows": 129278,
+  "nmc_note": "流通市值：面板实测 26094 行；其余由 float_shares.json 的流通股本×当日价回推（近似）",
+  "full4": {
+   "days": 166,
+   "n": 863,
+   "alpha": -0.1601,
+   "t": -0.71,
+   "raw": -0.2437,
+   "win": 44.6,
+   "day_win": 44.0,
+   "oos_days": 67,
+   "oos_alpha": 0.175,
+   "oos_t": 0.42,
+   "need_days": 1154
+  },
+  "pool": {
+   "days": 174,
+   "n": 1974,
+   "alpha": -0.2798,
+   "t": -2.29,
+   "raw": -0.3445,
+   "win": 44.0,
+   "day_win": 42.0,
+   "oos_days": 70,
+   "oos_alpha": -0.4279,
+   "oos_t": -1.9,
+   "need_days": 0
+  },
+  "forward": {
+   "days": 51,
+   "n": 398,
+   "mean": -0.28,
+   "mean_stock": -0.536,
+   "t": -0.71,
+   "win": 42.2,
+   "day_win": 39.2,
+   "need_days": 349
+  },
+  "coverage": {
+   "real_pairs": 398,
+   "in_panel": 166,
+   "recall": 0.4171
+  }
+ }
 }
