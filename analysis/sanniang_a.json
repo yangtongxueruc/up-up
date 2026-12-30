@@ -22,154 +22,56 @@
   "note": "全市场独立筛选，与「前收跌 ∩ 14:30 上涨」主池近乎正交。历史期望未验证为正，按「前向验证」跟踪，不作为买入信号。"
  },
  "latest": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "members": [
-   {
-    "code": "603011",
-    "sym": "sh603011",
-    "name": "合锻智能",
-    "prev": 18.36,
-    "p1430": 19.14,
-    "pclose": 19.12,
-    "chg1430": 4.25,
-    "chg_close": 4.14,
-    "turnover1430": 7.59,
-    "float_mktcap_yi": 94.63,
-    "vol_ratio": 1.14,
-    "p_next": 17.6,
-    "r_next": -8.05
-   },
-   {
-    "code": "002987",
-    "sym": "sz002987",
-    "name": "京北方",
-    "prev": 12.24,
-    "p1430": 12.75,
-    "pclose": 12.76,
-    "chg1430": 4.17,
-    "chg_close": 4.25,
-    "turnover1430": 7.46,
-    "float_mktcap_yi": 129.48,
-    "vol_ratio": 1.36,
-    "p_next": 12.24,
-    "r_next": -4.0
-   },
-   {
-    "code": "603118",
-    "sym": "sh603118",
-    "name": "共进股份",
-    "prev": 12.27,
-    "p1430": 12.77,
-    "pclose": 12.77,
-    "chg1430": 4.07,
-    "chg_close": 4.07,
-    "turnover1430": 5.65,
-    "float_mktcap_yi": 100.61,
-    "vol_ratio": 1.68,
-    "p_next": 12.69,
-    "r_next": -0.63
-   },
-   {
-    "code": "001232",
-    "sym": "sz001232",
-    "name": "嘉立创",
-    "prev": 189.14,
-    "p1430": 196.7,
-    "pclose": 196.7,
-    "chg1430": 4.0,
-    "chg_close": 4.0,
-    "turnover1430": 5.67,
-    "float_mktcap_yi": 87.03,
-    "vol_ratio": 1.24,
-    "p_next": 193.76,
-    "r_next": -1.49
-   },
-   {
-    "code": "000948",
-    "sym": "sz000948",
-    "name": "南天信息",
-    "prev": 14.48,
-    "p1430": 15.04,
-    "pclose": 15.02,
-    "chg1430": 3.87,
-    "chg_close": 3.73,
-    "turnover1430": 5.88,
-    "float_mktcap_yi": 58.44,
-    "vol_ratio": 1.85,
-    "p_next": 14.95,
-    "r_next": -0.6
-   },
-   {
-    "code": "002585",
-    "sym": "sz002585",
-    "name": "双星新材",
-    "prev": 6.91,
-    "p1430": 7.17,
-    "pclose": 7.16,
-    "chg1430": 3.76,
-    "chg_close": 3.62,
-    "turnover1430": 5.65,
-    "float_mktcap_yi": 63.39,
-    "vol_ratio": 2.89,
-    "p_next": 6.81,
-    "r_next": -5.02
-   },
    {
     "code": "002232",
     "sym": "sz002232",
     "name": "启明信息",
-    "prev": 14.84,
-    "p1430": 15.38,
-    "pclose": 15.37,
-    "chg1430": 3.64,
-    "chg_close": 3.57,
-    "turnover1430": 7.29,
-    "float_mktcap_yi": 62.67,
-    "vol_ratio": 1.86,
-    "p_next": 15.9,
-    "r_next": 3.38
+    "prev": 15.6,
+    "p1430": 16.26,
+    "pclose": 16.3,
+    "chg1430": 4.23,
+    "chg_close": 4.49,
+    "turnover1430": 8.43,
+    "float_mktcap_yi": 66.72,
+    "vol_ratio": 1.75
    },
    {
-    "code": "000026",
-    "sym": "sz000026",
-    "name": "飞亚达",
-    "prev": 30.52,
-    "p1430": 31.58,
-    "pclose": 31.68,
-    "chg1430": 3.47,
-    "chg_close": 3.8,
-    "turnover1430": 9.85,
-    "float_mktcap_yi": 115.34,
-    "vol_ratio": 1.14,
-    "p_next": 28.8,
-    "r_next": -8.8
-   },
-   {
-    "code": "002292",
-    "sym": "sz002292",
-    "name": "奥飞娱乐",
-    "prev": 8.15,
-    "p1430": 8.42,
-    "pclose": 8.4,
-    "chg1430": 3.31,
+    "code": "002929",
+    "sym": "sz002929",
+    "name": "润建股份",
+    "prev": 44.28,
+    "p1430": 45.7,
+    "pclose": 45.64,
+    "chg1430": 3.21,
     "chg_close": 3.07,
-    "turnover1430": 9.24,
-    "float_mktcap_yi": 85.5,
-    "vol_ratio": 1.16,
-    "p_next": 8.01,
-    "r_next": -4.87
+    "turnover1430": 6.28,
+    "float_mktcap_yi": 98.89,
+    "vol_ratio": 2.26
+   },
+   {
+    "code": "002935",
+    "sym": "sz002935",
+    "name": "天奥电子",
+    "prev": 15.59,
+    "p1430": 16.06,
+    "pclose": 15.99,
+    "chg1430": 3.01,
+    "chg_close": 2.57,
+    "turnover1430": 7.69,
+    "float_mktcap_yi": 66.37,
+    "vol_ratio": 2.65
    }
   ],
   "diag": {
    "all_a": 5584,
-   "base_n": 1143,
-   "fetched": 1142,
-   "band_3_5": 42,
-   "band_turn": 13,
-   "final": 9
-  },
-  "mean_r_next": -3.34,
-  "n_r_next": 9
+   "base_n": 1122,
+   "fetched": 1121,
+   "band_3_5": 26,
+   "band_turn": 3,
+   "final": 3
+  }
  },
  "history": [
   {
@@ -7069,57 +6971,59 @@
    },
    "mean_r_next": -3.34,
    "n_r_next": 9
+  },
+  {
+   "date": "2026-12-30",
+   "members": [
+    {
+     "code": "002232",
+     "sym": "sz002232",
+     "name": "启明信息",
+     "prev": 15.6,
+     "p1430": 16.26,
+     "pclose": 16.3,
+     "chg1430": 4.23,
+     "chg_close": 4.49,
+     "turnover1430": 8.43,
+     "float_mktcap_yi": 66.72,
+     "vol_ratio": 1.75
+    },
+    {
+     "code": "002929",
+     "sym": "sz002929",
+     "name": "润建股份",
+     "prev": 44.28,
+     "p1430": 45.7,
+     "pclose": 45.64,
+     "chg1430": 3.21,
+     "chg_close": 3.07,
+     "turnover1430": 6.28,
+     "float_mktcap_yi": 98.89,
+     "vol_ratio": 2.26
+    },
+    {
+     "code": "002935",
+     "sym": "sz002935",
+     "name": "天奥电子",
+     "prev": 15.59,
+     "p1430": 16.06,
+     "pclose": 15.99,
+     "chg1430": 3.01,
+     "chg_close": 2.57,
+     "turnover1430": 7.69,
+     "float_mktcap_yi": 66.37,
+     "vol_ratio": 2.65
+    }
+   ],
+   "diag": {
+    "all_a": 5584,
+    "base_n": 1122,
+    "fetched": 1121,
+    "band_3_5": 26,
+    "band_turn": 3,
+    "final": 3
+   }
   }
  ],
- "generated_at": "2026-12-29 14:32:25",
- "backfilled_at": "2026-12-30 11:39:37",
- "test": {
-  "generated_at": "2026-12-30 11:39:38",
-  "universe": "site/data 面板（主板 ∩ 前收跌 ∩ 14:30涨）",
-  "cost_pct": 0.2,
-  "nmc_real_rows": 27214,
-  "nmc_total_rows": 130398,
-  "nmc_note": "流通市值：面板实测 27214 行；其余由 float_shares.json 的流通股本×当日价回推（近似）",
-  "full4": {
-   "days": 167,
-   "n": 870,
-   "alpha": -0.1766,
-   "t": -0.79,
-   "raw": -0.2744,
-   "win": 44.3,
-   "day_win": 43.7,
-   "oos_days": 67,
-   "oos_alpha": 0.1184,
-   "oos_t": 0.28,
-   "need_days": 917
-  },
-  "pool": {
-   "days": 175,
-   "n": 1983,
-   "alpha": -0.2957,
-   "t": -2.41,
-   "raw": -0.3742,
-   "win": 43.8,
-   "day_win": 41.7,
-   "oos_days": 70,
-   "oos_alpha": -0.4534,
-   "oos_t": -1.99,
-   "need_days": 0
-  },
-  "forward": {
-   "days": 52,
-   "n": 407,
-   "mean": -0.339,
-   "mean_stock": -0.598,
-   "t": -0.87,
-   "win": 41.5,
-   "day_win": 38.5,
-   "need_days": 222
-  },
-  "coverage": {
-   "real_pairs": 407,
-   "in_panel": 170,
-   "recall": 0.4177
-  }
- }
+ "generated_at": "2026-12-30 14:42:28"
 }
