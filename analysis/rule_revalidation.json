@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-31 10:49",
- "D": 178,
- "N": 130398,
+ "generated_at": "2027-01-01 10:48",
+ "D": 179,
+ "N": 131047,
  "start": "2026-04-10",
- "end": "2026-12-29",
- "oos_start_date": "2026-09-11",
+ "end": "2026-12-30",
+ "oos_start_date": "2026-09-14",
  "base": {
-  "hr_A": 42.52,
-  "hr_B": 42.6,
-  "mean_A": -0.1077,
-  "mean_B": -0.1655
+  "hr_A": 42.62,
+  "hr_B": 42.72,
+  "mean_A": -0.1042,
+  "mean_B": -0.1614
  },
  "rule_count": 35,
  "summary": {
@@ -60,35 +60,35 @@
      1.5
     ]
    ],
-   "n": 64467,
-   "days": 178,
-   "hr": 44.87,
-   "mean_ret": -0.0071,
-   "excess_pp": 2.36,
-   "alpha": 0.0001,
-   "t": 0.01,
-   "alpha_days": 178,
+   "n": 64713,
+   "days": 179,
+   "hr": 44.92,
+   "mean_ret": -0.0058,
+   "excess_pp": 2.3,
+   "alpha": -0.0014,
+   "t": -0.06,
+   "alpha_days": 179,
    "days_beat": 95,
-   "days_total": 178,
-   "oos_alpha": -0.0414,
-   "oos_t": -0.93,
+   "days_total": 179,
+   "oos_alpha": -0.0433,
+   "oos_t": -0.97,
    "oos_days": 72,
-   "need_days": 7119822,
+   "need_days": 198710,
    "buyable": {
-    "n": 59679,
-    "alpha": -0.134,
-    "t": -5.86,
-    "days": 178,
-    "hr": 43.84
+    "n": 59907,
+    "alpha": -0.1354,
+    "t": -5.95,
+    "days": 179,
+    "hr": 43.89
    },
    "by_regime": {
     "强涨": {
-     "n": 18574,
+     "n": 18820,
      "hr": 57.45,
-     "excess_pp": 5.42,
-     "alpha": 0.0615,
-     "t": 0.87,
-     "days": 30
+     "excess_pp": 5.2,
+     "alpha": 0.0508,
+     "t": 0.73,
+     "days": 31
     },
     "平": {
      "n": 14959,
@@ -132,7 +132,7 @@
     }
    },
    "verdict": "不显著",
-   "alt_hr": 44.5
+   "alt_hr": 44.57
   },
   {
    "id": "briefA1",
@@ -152,35 +152,35 @@
      2.0
     ]
    ],
-   "n": 44666,
-   "days": 178,
-   "hr": 44.74,
-   "mean_ret": -0.1025,
-   "excess_pp": 2.22,
-   "alpha": -0.1635,
-   "t": -5.44,
-   "alpha_days": 178,
+   "n": 44801,
+   "days": 179,
+   "hr": 44.77,
+   "mean_ret": -0.102,
+   "excess_pp": 2.15,
+   "alpha": -0.1655,
+   "t": -5.52,
+   "alpha_days": 179,
    "days_beat": 85,
-   "days_total": 178,
-   "oos_alpha": -0.2773,
-   "oos_t": -5.37,
+   "days_total": 179,
+   "oos_alpha": -0.2707,
+   "oos_t": -5.34,
    "oos_days": 72,
    "need_days": 0,
    "buyable": {
-    "n": 44666,
-    "alpha": -0.1635,
-    "t": -5.44,
-    "days": 178,
-    "hr": 44.74
+    "n": 44801,
+    "alpha": -0.1655,
+    "t": -5.52,
+    "days": 179,
+    "hr": 44.77
    },
    "by_regime": {
     "强涨": {
-     "n": 13292,
-     "hr": 58.77,
-     "excess_pp": 6.75,
-     "alpha": -0.0866,
-     "t": -0.98,
-     "days": 30
+     "n": 13427,
+     "hr": 58.73,
+     "excess_pp": 6.48,
+     "alpha": -0.1008,
+     "t": -1.16,
+     "days": 31
     },
     "平": {
      "n": 10244,
@@ -224,7 +224,7 @@
     }
    },
    "verdict": "显著为负",
-   "alt_hr": 44.13
+   "alt_hr": 44.17
   },
   {
    "id": "briefA2",
@@ -249,35 +249,35 @@
      5.0
     ]
    ],
-   "n": 36438,
-   "days": 178,
-   "hr": 43.6,
-   "mean_ret": -0.1903,
-   "excess_pp": 1.09,
-   "alpha": -0.1594,
-   "t": -5.2,
-   "alpha_days": 178,
+   "n": 36559,
+   "days": 179,
+   "hr": 43.65,
+   "mean_ret": -0.1892,
+   "excess_pp": 1.02,
+   "alpha": -0.1611,
+   "t": -5.28,
+   "alpha_days": 179,
    "days_beat": 83,
-   "days_total": 178,
-   "oos_alpha": -0.2222,
-   "oos_t": -3.93,
+   "days_total": 179,
+   "oos_alpha": -0.218,
+   "oos_t": -3.88,
    "oos_days": 72,
    "need_days": 0,
    "buyable": {
-    "n": 36438,
-    "alpha": -0.1594,
-    "t": -5.2,
-    "days": 178,
-    "hr": 43.6
+    "n": 36559,
+    "alpha": -0.1611,
+    "t": -5.28,
+    "days": 179,
+    "hr": 43.65
    },
    "by_regime": {
     "强涨": {
-     "n": 10126,
-     "hr": 56.35,
-     "excess_pp": 4.32,
-     "alpha": -0.1582,
-     "t": -2.3,
-     "days": 30
+     "n": 10247,
+     "hr": 56.36,
+     "excess_pp": 4.1,
+     "alpha": -0.1682,
+     "t": -2.5,
+     "days": 31
     },
     "平": {
      "n": 8752,
@@ -321,7 +321,7 @@
     }
    },
    "verdict": "显著为负",
-   "alt_hr": 42.99
+   "alt_hr": 43.04
   },
   {
    "id": "briefA3",
@@ -346,35 +346,35 @@
      4.0
     ]
    ],
-   "n": 12250,
-   "days": 178,
-   "hr": 44.72,
-   "mean_ret": -0.1823,
-   "excess_pp": 2.2,
-   "alpha": -0.3564,
-   "t": -4.96,
-   "alpha_days": 177,
+   "n": 12267,
+   "days": 179,
+   "hr": 44.68,
+   "mean_ret": -0.1833,
+   "excess_pp": 2.06,
+   "alpha": -0.3629,
+   "t": -5.06,
+   "alpha_days": 178,
    "days_beat": 82,
-   "days_total": 178,
-   "oos_alpha": -0.5973,
-   "oos_t": -4.92,
+   "days_total": 179,
+   "oos_alpha": -0.6018,
+   "oos_t": -4.94,
    "oos_days": 71,
    "need_days": 0,
    "buyable": {
-    "n": 12250,
-    "alpha": -0.3564,
-    "t": -4.96,
-    "days": 177,
-    "hr": 44.72
+    "n": 12267,
+    "alpha": -0.3629,
+    "t": -5.06,
+    "days": 178,
+    "hr": 44.68
    },
    "by_regime": {
     "强涨": {
-     "n": 3644,
-     "hr": 55.95,
-     "excess_pp": 3.93,
-     "alpha": -0.004,
-     "t": -0.02,
-     "days": 30
+     "n": 3661,
+     "hr": 55.78,
+     "excess_pp": 3.52,
+     "alpha": -0.0524,
+     "t": -0.29,
+     "days": 31
     },
     "涨": {
      "n": 2847,
@@ -418,7 +418,7 @@
     }
    },
    "verdict": "显著为负",
-   "alt_hr": 43.55
+   "alt_hr": 43.52
   },
   {
    "id": "briefA4",
@@ -443,35 +443,35 @@
      3.0
     ]
    ],
-   "n": 3342,
-   "days": 155,
-   "hr": 45.39,
-   "mean_ret": 0.0465,
-   "excess_pp": 2.87,
-   "alpha": 0.0183,
-   "t": 0.21,
-   "alpha_days": 110,
+   "n": 3372,
+   "days": 156,
+   "hr": 45.46,
+   "mean_ret": 0.0463,
+   "excess_pp": 2.84,
+   "alpha": 0.013,
+   "t": 0.15,
+   "alpha_days": 111,
    "days_beat": 70,
-   "days_total": 155,
-   "oos_alpha": -0.058,
-   "oos_t": -0.41,
-   "oos_days": 45,
-   "need_days": 9868,
+   "days_total": 156,
+   "oos_alpha": -0.0693,
+   "oos_t": -0.5,
+   "oos_days": 46,
+   "need_days": 19623,
    "buyable": {
-    "n": 3342,
-    "alpha": 0.0183,
-    "t": 0.21,
-    "days": 110,
-    "hr": 45.39
+    "n": 3372,
+    "alpha": 0.013,
+    "t": 0.15,
+    "days": 111,
+    "hr": 45.46
    },
    "by_regime": {
     "强涨": {
-     "n": 914,
-     "hr": 48.47,
-     "excess_pp": -3.56,
-     "alpha": -0.214,
-     "t": -1.12,
-     "days": 21
+     "n": 944,
+     "hr": 48.62,
+     "excess_pp": -3.63,
+     "alpha": -0.2306,
+     "t": -1.26,
+     "days": 22
     },
     "跌": {
      "n": 289,
@@ -515,7 +515,7 @@
     }
    },
    "verdict": "不显著",
-   "alt_hr": 47.37
+   "alt_hr": 47.45
   },
   {
    "id": "briefA5",
@@ -535,35 +535,35 @@
      0.0
     ]
    ],
-   "n": 104483,
-   "days": 178,
-   "hr": 41.18,
-   "mean_ret": -0.2136,
-   "excess_pp": -1.33,
-   "alpha": -0.053,
-   "t": -3.71,
-   "alpha_days": 178,
+   "n": 104834,
+   "days": 179,
+   "hr": 41.25,
+   "mean_ret": -0.2119,
+   "excess_pp": -1.37,
+   "alpha": -0.0544,
+   "t": -3.8,
+   "alpha_days": 179,
    "days_beat": 65,
-   "days_total": 178,
-   "oos_alpha": -0.077,
+   "days_total": 179,
+   "oos_alpha": -0.0773,
    "oos_t": -3.35,
    "oos_days": 72,
    "need_days": 0,
    "buyable": {
-    "n": 104483,
-    "alpha": -0.053,
-    "t": -3.71,
-    "days": 178,
-    "hr": 41.18
+    "n": 104834,
+    "alpha": -0.0544,
+    "t": -3.8,
+    "days": 179,
+    "hr": 41.25
    },
    "by_regime": {
     "强涨": {
-     "n": 17047,
-     "hr": 53.94,
-     "excess_pp": 1.91,
-     "alpha": -0.0735,
-     "t": -1.01,
-     "days": 30
+     "n": 17398,
+     "hr": 54.06,
+     "excess_pp": 1.81,
+     "alpha": -0.0807,
+     "t": -1.15,
+     "days": 31
     },
     "平": {
      "n": 29694,
@@ -607,7 +607,7 @@
     }
    },
    "verdict": "显著为负",
-   "alt_hr": 41.71
+   "alt_hr": 41.78
   },
   {
    "id": "briefA6",
@@ -636,7 +636,7 @@
    "days": 70,
    "hr": 56.25,
    "mean_ret": 0.4268,
-   "excess_pp": 13.73,
+   "excess_pp": 13.63,
    "alpha": 0.2851,
    "t": 1.3,
    "alpha_days": 31,
@@ -673,7 +673,7 @@
     "强涨": {
      "n": 120,
      "hr": 52.5,
-     "excess_pp": 0.47,
+     "excess_pp": 0.25,
      "alpha": 0.609,
      "t": 1.93,
      "days": 10
@@ -716,35 +716,35 @@
      0.19
     ]
    ],
-   "n": 40834,
-   "days": 176,
-   "hr": 39.77,
-   "mean_ret": -0.3773,
-   "excess_pp": -2.83,
-   "alpha": -0.2957,
-   "t": -10.15,
-   "alpha_days": 176,
+   "n": 40924,
+   "days": 177,
+   "hr": 39.8,
+   "mean_ret": -0.3757,
+   "excess_pp": -2.91,
+   "alpha": -0.2958,
+   "t": -10.21,
+   "alpha_days": 177,
    "days_beat": 44,
-   "days_total": 176,
-   "oos_alpha": -0.3282,
-   "oos_t": -6.41,
+   "days_total": 177,
+   "oos_alpha": -0.3226,
+   "oos_t": -6.33,
    "oos_days": 71,
    "need_days": 0,
    "buyable": {
-    "n": 40834,
-    "alpha": -0.2957,
-    "t": -10.15,
-    "days": 176,
-    "hr": 39.77
+    "n": 40924,
+    "alpha": -0.2958,
+    "t": -10.21,
+    "days": 177,
+    "hr": 39.8
    },
    "by_regime": {
     "强涨": {
-     "n": 12526,
-     "hr": 48.77,
-     "excess_pp": -0.6,
-     "alpha": -0.2597,
-     "t": -4.8,
-     "days": 30
+     "n": 12616,
+     "hr": 48.82,
+     "excess_pp": -0.87,
+     "alpha": -0.2615,
+     "t": -5.0,
+     "days": 31
     },
     "平": {
      "n": 9143,
@@ -788,7 +788,7 @@
     }
    },
    "verdict": "显著为负",
-   "alt_hr": 48.96
+   "alt_hr": 48.99
   },
   {
    "id": "briefB2",
@@ -808,35 +808,35 @@
      -0.1
     ]
    ],
-   "n": 40288,
-   "days": 176,
-   "hr": 45.78,
-   "mean_ret": -0.0753,
-   "excess_pp": 3.18,
-   "alpha": 0.0327,
-   "t": 1.15,
-   "alpha_days": 176,
-   "days_beat": 104,
-   "days_total": 176,
-   "oos_alpha": -0.0275,
-   "oos_t": -0.56,
+   "n": 40553,
+   "days": 177,
+   "hr": 45.95,
+   "mean_ret": -0.07,
+   "excess_pp": 3.24,
+   "alpha": 0.033,
+   "t": 1.17,
+   "alpha_days": 177,
+   "days_beat": 105,
+   "days_total": 177,
+   "oos_alpha": -0.0245,
+   "oos_t": -0.5,
    "oos_days": 71,
-   "need_days": 357,
+   "need_days": 341,
    "buyable": {
-    "n": 40288,
-    "alpha": 0.0327,
-    "t": 1.15,
-    "days": 176,
-    "hr": 45.78
+    "n": 40553,
+    "alpha": 0.033,
+    "t": 1.17,
+    "days": 177,
+    "hr": 45.95
    },
    "by_regime": {
     "强涨": {
-     "n": 8571,
-     "hr": 49.85,
-     "excess_pp": 0.49,
-     "alpha": -0.0697,
-     "t": -0.71,
-     "days": 30
+     "n": 8836,
+     "hr": 50.52,
+     "excess_pp": 0.83,
+     "alpha": -0.0649,
+     "t": -0.68,
+     "days": 31
     },
     "平": {
      "n": 9824,
@@ -880,7 +880,7 @@
     }
    },
    "verdict": "不显著",
-   "alt_hr": 35.43
+   "alt_hr": 35.62
   },
   {
    "id": "briefB3",
@@ -900,35 +900,35 @@
      2.23
     ]
    ],
-   "n": 41409,
-   "days": 177,
-   "hr": 43.28,
-   "mean_ret": -0.2465,
-   "excess_pp": 0.68,
-   "alpha": -0.254,
-   "t": -7.89,
-   "alpha_days": 177,
+   "n": 41512,
+   "days": 178,
+   "hr": 43.29,
+   "mean_ret": -0.2462,
+   "excess_pp": 0.57,
+   "alpha": -0.2569,
+   "t": -7.99,
+   "alpha_days": 178,
    "days_beat": 76,
-   "days_total": 177,
-   "oos_alpha": -0.379,
-   "oos_t": -7.02,
+   "days_total": 178,
+   "oos_alpha": -0.37,
+   "oos_t": -7.08,
    "oos_days": 71,
    "need_days": 0,
    "buyable": {
-    "n": 41409,
-    "alpha": -0.254,
-    "t": -7.89,
-    "days": 177,
-    "hr": 43.28
+    "n": 41512,
+    "alpha": -0.2569,
+    "t": -7.99,
+    "days": 178,
+    "hr": 43.29
    },
    "by_regime": {
     "强涨": {
-     "n": 12905,
-     "hr": 55.37,
-     "excess_pp": 6.01,
-     "alpha": -0.1149,
-     "t": -1.5,
-     "days": 30
+     "n": 13008,
+     "hr": 55.31,
+     "excess_pp": 5.62,
+     "alpha": -0.136,
+     "t": -1.76,
+     "days": 31
     },
     "平": {
      "n": 9313,
@@ -972,7 +972,7 @@
     }
    },
    "verdict": "显著为负",
-   "alt_hr": 46.14
+   "alt_hr": 46.15
   },
   {
    "id": "briefB4",
@@ -992,35 +992,35 @@
      3.0
     ]
    ],
-   "n": 45818,
-   "days": 178,
-   "hr": 43.16,
-   "mean_ret": -0.2666,
-   "excess_pp": 0.56,
-   "alpha": -0.1745,
+   "n": 45897,
+   "days": 179,
+   "hr": 43.19,
+   "mean_ret": -0.265,
+   "excess_pp": 0.47,
+   "alpha": -0.1734,
    "t": -4.33,
-   "alpha_days": 178,
+   "alpha_days": 179,
    "days_beat": 87,
-   "days_total": 178,
-   "oos_alpha": -0.2367,
-   "oos_t": -3.47,
+   "days_total": 179,
+   "oos_alpha": -0.2293,
+   "oos_t": -3.36,
    "oos_days": 72,
    "need_days": 0,
    "buyable": {
-    "n": 45818,
-    "alpha": -0.1745,
+    "n": 45897,
+    "alpha": -0.1734,
     "t": -4.33,
-    "days": 178,
-    "hr": 43.16
+    "days": 179,
+    "hr": 43.19
    },
    "by_regime": {
     "强涨": {
-     "n": 10865,
-     "hr": 53.52,
-     "excess_pp": 4.15,
-     "alpha": -0.0953,
-     "t": -0.88,
-     "days": 30
+     "n": 10944,
+     "hr": 53.57,
+     "excess_pp": 3.88,
+     "alpha": -0.0912,
+     "t": -0.87,
+     "days": 31
     },
     "平": {
      "n": 11160,
@@ -1064,7 +1064,7 @@
     }
    },
    "verdict": "显著为负",
-   "alt_hr": 44.04
+   "alt_hr": 44.07
   },
   {
    "id": "briefB5",
@@ -1084,35 +1084,35 @@
      2.74
     ]
    ],
-   "n": 41071,
-   "days": 178,
-   "hr": 41.74,
-   "mean_ret": -0.1585,
-   "excess_pp": -0.86,
-   "alpha": 0.0044,
-   "t": 0.07,
-   "alpha_days": 178,
+   "n": 41375,
+   "days": 179,
+   "hr": 41.9,
+   "mean_ret": -0.1547,
+   "excess_pp": -0.81,
+   "alpha": 0.0027,
+   "t": 0.05,
+   "alpha_days": 179,
    "days_beat": 77,
-   "days_total": 178,
-   "oos_alpha": 0.0318,
-   "oos_t": 0.36,
+   "days_total": 179,
+   "oos_alpha": 0.022,
+   "oos_t": 0.25,
    "oos_days": 72,
-   "need_days": 145129,
+   "need_days": 286221,
    "buyable": {
-    "n": 41071,
-    "alpha": 0.0044,
-    "t": 0.07,
-    "days": 178,
-    "hr": 41.74
+    "n": 41375,
+    "alpha": 0.0027,
+    "t": 0.05,
+    "days": 179,
+    "hr": 41.9
    },
    "by_regime": {
     "强涨": {
-     "n": 8361,
-     "hr": 38.15,
-     "excess_pp": -11.21,
-     "alpha": -0.3118,
-     "t": -1.49,
-     "days": 30
+     "n": 8665,
+     "hr": 39.08,
+     "excess_pp": -10.61,
+     "alpha": -0.3114,
+     "t": -1.53,
+     "days": 31
     },
     "平": {
      "n": 11433,
@@ -1156,7 +1156,7 @@
     }
    },
    "verdict": "不显著",
-   "alt_hr": 39.42
+   "alt_hr": 39.58
   },
   {
    "id": "BUY",
@@ -1170,35 +1170,35 @@
    "note": "对照组，不是选股规则；用于判断其它规则相对「买下整个池子」是否有增量。",
    "comparable": true,
    "conds": [],
-   "n": 125610,
-   "days": 178,
-   "hr": 41.93,
-   "mean_ret": -0.1713,
+   "n": 126241,
+   "days": 179,
+   "hr": 42.04,
+   "mean_ret": -0.1676,
    "excess_pp": -0.58,
-   "alpha": -0.0588,
-   "t": -7.5,
-   "alpha_days": 178,
+   "alpha": -0.0587,
+   "t": -7.53,
+   "alpha_days": 179,
    "days_beat": 48,
-   "days_total": 178,
-   "oos_alpha": -0.0694,
-   "oos_t": -5.48,
+   "days_total": 179,
+   "oos_alpha": -0.0661,
+   "oos_t": -5.36,
    "oos_days": 72,
    "need_days": 0,
    "buyable": {
-    "n": 125610,
-    "alpha": -0.0588,
-    "t": -7.5,
-    "days": 178,
-    "hr": 41.93
+    "n": 126241,
+    "alpha": -0.0587,
+    "t": -7.53,
+    "days": 179,
+    "hr": 42.04
    },
    "by_regime": {
     "强涨": {
-     "n": 31636,
-     "hr": 51.21,
-     "excess_pp": -0.82,
-     "alpha": -0.1014,
-     "t": -5.03,
-     "days": 30
+     "n": 32267,
+     "hr": 51.46,
+     "excess_pp": -0.8,
+     "alpha": -0.0993,
+     "t": -5.07,
+     "days": 31
     },
     "平": {
      "n": 30314,
@@ -1242,7 +1242,7 @@
     }
    },
    "verdict": "显著为负",
-   "alt_hr": 41.99
+   "alt_hr": 42.11
   },
   {
    "id": "A",
@@ -1267,26 +1267,26 @@
      2
     ]
    ],
-   "n": 6345,
-   "days": 178,
-   "hr": 42.44,
-   "mean_ret": -0.2284,
-   "excess_pp": -0.07,
-   "alpha": -0.1356,
-   "t": -1.91,
-   "alpha_days": 174,
+   "n": 6356,
+   "days": 179,
+   "hr": 42.46,
+   "mean_ret": -0.2263,
+   "excess_pp": -0.16,
+   "alpha": -0.1326,
+   "t": -1.87,
+   "alpha_days": 175,
    "days_beat": 80,
-   "days_total": 178,
-   "oos_alpha": -0.2809,
-   "oos_t": -2.16,
+   "days_total": 179,
+   "oos_alpha": -0.2834,
+   "oos_t": -2.18,
    "oos_days": 69,
-   "need_days": 17,
+   "need_days": 26,
    "buyable": {
-    "n": 6345,
-    "alpha": -0.1356,
-    "t": -1.91,
-    "days": 174,
-    "hr": 42.44
+    "n": 6356,
+    "alpha": -0.1326,
+    "t": -1.87,
+    "days": 175,
+    "hr": 42.46
    },
    "by_regime": {
     "震荡": {
@@ -1298,12 +1298,12 @@
      "days": 1
     },
     "强涨": {
-     "n": 1549,
-     "hr": 50.03,
-     "excess_pp": -1.99,
-     "alpha": -0.0158,
-     "t": -0.12,
-     "days": 30
+     "n": 1560,
+     "hr": 50.06,
+     "excess_pp": -2.19,
+     "alpha": -0.0027,
+     "t": -0.02,
+     "days": 31
     },
     "涨": {
      "n": 1415,
@@ -1339,7 +1339,7 @@
     }
    },
    "verdict": "不显著",
-   "alt_hr": 41.36
+   "alt_hr": 41.38
   },
   {
    "id": "B",
@@ -1364,26 +1364,26 @@
      3
     ]
    ],
-   "n": 1516,
-   "days": 173,
-   "hr": 44.46,
-   "mean_ret": -0.3318,
-   "excess_pp": 1.94,
-   "alpha": -0.343,
-   "t": -3.0,
-   "alpha_days": 151,
-   "days_beat": 81,
-   "days_total": 173,
-   "oos_alpha": -0.6008,
-   "oos_t": -2.73,
+   "n": 1519,
+   "days": 174,
+   "hr": 44.5,
+   "mean_ret": -0.33,
+   "excess_pp": 1.88,
+   "alpha": -0.3407,
+   "t": -2.99,
+   "alpha_days": 152,
+   "days_beat": 82,
+   "days_total": 174,
+   "oos_alpha": -0.5933,
+   "oos_t": -2.69,
    "oos_days": 55,
    "need_days": 0,
    "buyable": {
-    "n": 1516,
-    "alpha": -0.343,
-    "t": -3.0,
-    "days": 151,
-    "hr": 44.46
+    "n": 1519,
+    "alpha": -0.3407,
+    "t": -2.99,
+    "days": 152,
+    "hr": 44.5
    },
    "by_regime": {
     "震荡": {
@@ -1403,12 +1403,12 @@
      "days": 29
     },
     "强涨": {
-     "n": 359,
-     "hr": 52.65,
-     "excess_pp": 0.62,
-     "alpha": -0.1335,
+     "n": 362,
+     "hr": 52.76,
+     "excess_pp": 0.51,
+     "alpha": -0.1284,
      "t": -0.66,
-     "days": 27
+     "days": 28
     },
     "跌": {
      "n": 300,
@@ -1436,7 +1436,7 @@
     }
    },
    "verdict": "显著为负",
-   "alt_hr": 43.01
+   "alt_hr": 43.05
   },
   {
    "id": "C",
@@ -1470,7 +1470,7 @@
    "days": 130,
    "hr": 43.19,
    "mean_ret": -0.2402,
-   "excess_pp": 0.67,
+   "excess_pp": 0.56,
    "alpha": -0.1229,
    "t": -0.93,
    "alpha_days": 89,
@@ -1515,7 +1515,7 @@
     "强涨": {
      "n": 542,
      "hr": 52.21,
-     "excess_pp": 0.19,
+     "excess_pp": -0.04,
      "alpha": 0.0136,
      "t": 0.08,
      "days": 25
@@ -1563,26 +1563,26 @@
      4
     ]
    ],
-   "n": 8411,
-   "days": 178,
-   "hr": 43.34,
-   "mean_ret": -0.1912,
-   "excess_pp": 0.82,
-   "alpha": -0.111,
-   "t": -1.44,
-   "alpha_days": 177,
-   "days_beat": 87,
-   "days_total": 178,
-   "oos_alpha": -0.1515,
-   "oos_t": -1.25,
+   "n": 8437,
+   "days": 179,
+   "hr": 43.42,
+   "mean_ret": -0.1847,
+   "excess_pp": 0.79,
+   "alpha": -0.1031,
+   "t": -1.33,
+   "alpha_days": 178,
+   "days_beat": 88,
+   "days_total": 179,
+   "oos_alpha": -0.1413,
+   "oos_t": -1.15,
    "oos_days": 72,
-   "need_days": 165,
+   "need_days": 225,
    "buyable": {
-    "n": 8411,
-    "alpha": -0.111,
-    "t": -1.44,
-    "days": 177,
-    "hr": 43.34
+    "n": 8437,
+    "alpha": -0.1031,
+    "t": -1.33,
+    "days": 178,
+    "hr": 43.42
    },
    "by_regime": {
     "震荡": {
@@ -1602,12 +1602,12 @@
      "days": 32
     },
     "强涨": {
-     "n": 1491,
-     "hr": 51.58,
-     "excess_pp": -0.45,
-     "alpha": -0.0233,
-     "t": -0.1,
-     "days": 30
+     "n": 1517,
+     "hr": 51.88,
+     "excess_pp": -0.37,
+     "alpha": 0.0194,
+     "t": 0.08,
+     "days": 31
     },
     "弱跌": {
      "n": 969,
@@ -1635,7 +1635,7 @@
     }
    },
    "verdict": "不显著",
-   "alt_hr": 42.49
+   "alt_hr": 42.57
   },
   {
    "id": "briefZT1",
@@ -1655,19 +1655,19 @@
      3.0
     ]
    ],
-   "n": 471,
-   "days": 134,
-   "hr": 66.45,
-   "mean_ret": 2.9026,
-   "excess_pp": 23.94,
-   "alpha": 2.4502,
-   "t": 6.16,
-   "alpha_days": 62,
+   "n": 475,
+   "days": 135,
+   "hr": 66.32,
+   "mean_ret": 2.8975,
+   "excess_pp": 23.69,
+   "alpha": 2.4382,
+   "t": 6.23,
+   "alpha_days": 63,
    "days_beat": 103,
-   "days_total": 134,
-   "oos_alpha": 2.3824,
-   "oos_t": 3.22,
-   "oos_days": 20,
+   "days_total": 135,
+   "oos_alpha": 2.3499,
+   "oos_t": 3.34,
+   "oos_days": 21,
    "need_days": 0,
    "buyable": null,
    "by_regime": {
@@ -1696,12 +1696,12 @@
      "days": 12
     },
     "强涨": {
-     "n": 164,
-     "hr": 73.17,
-     "excess_pp": 21.14,
-     "alpha": 3.3914,
-     "t": 6.73,
-     "days": 18
+     "n": 168,
+     "hr": 72.62,
+     "excess_pp": 20.37,
+     "alpha": 3.3024,
+     "t": 6.81,
+     "days": 19
     },
     "涨": {
      "n": 91,
@@ -1721,7 +1721,7 @@
     }
    },
    "verdict": "显著为正",
-   "alt_hr": 67.3
+   "alt_hr": 67.16
   },
   {
    "id": "MF",
@@ -1735,26 +1735,26 @@
    "note": "现行生产信号。约 69% 为 14:30 已涨停（市价买不进），全组 alpha 显著 ≠ 可跟买；可直买部分不显著。",
    "comparable": true,
    "conds": [],
-   "n": 5340,
-   "days": 178,
+   "n": 5370,
+   "days": 179,
    "hr": 50.6,
-   "mean_ret": 0.7265,
-   "excess_pp": 8.08,
-   "alpha": 0.7969,
-   "t": 8.72,
-   "alpha_days": 178,
+   "mean_ret": 0.7273,
+   "excess_pp": 7.97,
+   "alpha": 0.7939,
+   "t": 8.73,
+   "alpha_days": 179,
    "days_beat": 116,
-   "days_total": 178,
-   "oos_alpha": 0.6679,
-   "oos_t": 4.68,
+   "days_total": 179,
+   "oos_alpha": 0.6522,
+   "oos_t": 4.58,
    "oos_days": 72,
    "need_days": 0,
    "buyable": {
-    "n": 1730,
-    "alpha": -0.2461,
-    "t": -2.18,
-    "days": 114,
-    "hr": 40.69
+    "n": 1742,
+    "alpha": -0.2551,
+    "t": -2.27,
+    "days": 115,
+    "hr": 40.59
    },
    "by_regime": {
     "弱跌": {
@@ -1766,12 +1766,12 @@
      "days": 33
     },
     "强涨": {
-     "n": 900,
-     "hr": 63.0,
-     "excess_pp": 10.97,
-     "alpha": 1.4474,
-     "t": 5.75,
-     "days": 30
+     "n": 930,
+     "hr": 62.58,
+     "excess_pp": 10.33,
+     "alpha": 1.4093,
+     "t": 5.72,
+     "days": 31
     },
     "涨": {
      "n": 960,
@@ -1821,35 +1821,35 @@
    "note": "强涨→换手≥3% 且 量比≤1.0 且 活跃度≥3（不加涨幅上限）；涨→换手≥5% 且 涨幅≤0.5%；平→涨幅≤0.6% 且 换手≥2% 且 量比≤1.0；跌→涨幅≤0.6% 且 换手≥2% 且 量比≤1.0；弱跌→涨幅≤0.4%（低涨幅）",
    "comparable": true,
    "conds": [],
-   "n": 6608,
-   "days": 156,
-   "hr": 45.51,
-   "mean_ret": 0.0897,
-   "excess_pp": 2.99,
-   "alpha": -0.0062,
-   "t": -0.07,
-   "alpha_days": 128,
+   "n": 6620,
+   "days": 157,
+   "hr": 45.47,
+   "mean_ret": 0.0895,
+   "excess_pp": 2.85,
+   "alpha": -0.0107,
+   "t": -0.12,
+   "alpha_days": 129,
    "days_beat": 74,
-   "days_total": 156,
-   "oos_alpha": -0.3121,
-   "oos_t": -1.63,
-   "oos_days": 34,
-   "need_days": 104362,
+   "days_total": 157,
+   "oos_alpha": -0.32,
+   "oos_t": -1.72,
+   "oos_days": 35,
+   "need_days": 35705,
    "buyable": {
-    "n": 6355,
-    "alpha": -0.0268,
-    "t": -0.29,
-    "days": 128,
-    "hr": 44.52
+    "n": 6363,
+    "alpha": -0.0374,
+    "t": -0.41,
+    "days": 129,
+    "hr": 44.48
    },
    "by_regime": {
     "强涨": {
-     "n": 3500,
-     "hr": 51.77,
-     "excess_pp": -0.25,
-     "alpha": 0.0433,
-     "t": 0.24,
-     "days": 28
+     "n": 3512,
+     "hr": 51.68,
+     "excess_pp": -0.57,
+     "alpha": 0.0215,
+     "t": 0.12,
+     "days": 29
     },
     "弱跌": {
      "n": 2005,
@@ -1885,7 +1885,7 @@
     }
    },
    "verdict": "不显著",
-   "alt_hr": 44.48
+   "alt_hr": 44.44
   },
   {
    "id": "S",
@@ -1910,35 +1910,35 @@
      3.0
     ]
    ],
-   "n": 3552,
-   "days": 160,
-   "hr": 46.93,
-   "mean_ret": 0.2647,
-   "excess_pp": 4.41,
-   "alpha": 0.7211,
-   "t": 4.81,
-   "alpha_days": 126,
+   "n": 3584,
+   "days": 161,
+   "hr": 46.99,
+   "mean_ret": 0.2638,
+   "excess_pp": 4.36,
+   "alpha": 0.712,
+   "t": 4.78,
+   "alpha_days": 127,
    "days_beat": 91,
-   "days_total": 160,
-   "oos_alpha": 0.5134,
-   "oos_t": 2.48,
-   "oos_days": 49,
+   "days_total": 161,
+   "oos_alpha": 0.4944,
+   "oos_t": 2.43,
+   "oos_days": 50,
    "need_days": 0,
    "buyable": {
-    "n": 3342,
-    "alpha": 0.0183,
-    "t": 0.21,
-    "days": 110,
-    "hr": 45.39
+    "n": 3372,
+    "alpha": 0.013,
+    "t": 0.15,
+    "days": 111,
+    "hr": 45.46
    },
    "by_regime": {
     "强涨": {
-     "n": 976,
-     "hr": 50.41,
-     "excess_pp": -1.62,
-     "alpha": 0.6584,
-     "t": 1.97,
-     "days": 24
+     "n": 1008,
+     "hr": 50.5,
+     "excess_pp": -1.76,
+     "alpha": 0.6146,
+     "t": 1.9,
+     "days": 25
     },
     "跌": {
      "n": 325,
@@ -1982,7 +1982,7 @@
     }
    },
    "verdict": "显著为正",
-   "alt_hr": 48.85
+   "alt_hr": 48.91
   },
   {
    "id": "SC",
@@ -2002,35 +2002,35 @@
      1.0
     ]
    ],
-   "n": 4357,
-   "days": 171,
-   "hr": 57.98,
-   "mean_ret": 0.8506,
-   "excess_pp": 15.46,
-   "alpha": 0.7761,
-   "t": 7.49,
-   "alpha_days": 163,
+   "n": 4370,
+   "days": 172,
+   "hr": 57.96,
+   "mean_ret": 0.8496,
+   "excess_pp": 15.34,
+   "alpha": 0.7709,
+   "t": 7.48,
+   "alpha_days": 164,
    "days_beat": 132,
-   "days_total": 171,
-   "oos_alpha": 0.4177,
-   "oos_t": 2.25,
+   "days_total": 172,
+   "oos_alpha": 0.436,
+   "oos_t": 2.37,
    "oos_days": 63,
    "need_days": 0,
    "buyable": {
-    "n": 4357,
-    "alpha": 0.7761,
-    "t": 7.49,
-    "days": 163,
-    "hr": 57.98
+    "n": 4370,
+    "alpha": 0.7709,
+    "t": 7.48,
+    "days": 164,
+    "hr": 57.96
    },
    "by_regime": {
     "强涨": {
-     "n": 1901,
-     "hr": 63.28,
-     "excess_pp": 11.26,
-     "alpha": 0.8838,
-     "t": 3.81,
-     "days": 29
+     "n": 1914,
+     "hr": 63.22,
+     "excess_pp": 10.97,
+     "alpha": 0.8518,
+     "t": 3.76,
+     "days": 30
     },
     "涨": {
      "n": 562,
@@ -2128,7 +2128,7 @@
    "days": 33,
    "hr": 43.43,
    "mean_ret": -0.3507,
-   "excess_pp": 0.91,
+   "excess_pp": 0.81,
    "alpha": -0.2103,
    "t": -0.43,
    "alpha_days": 17,
@@ -2173,7 +2173,7 @@
     "强涨": {
      "n": 3,
      "hr": 33.33,
-     "excess_pp": -18.69,
+     "excess_pp": -18.92,
      "alpha": null,
      "t": null,
      "days": 0
@@ -2208,16 +2208,16 @@
      1.0
     ]
    ],
-   "n": 33,
-   "days": 28,
-   "hr": 81.82,
-   "mean_ret": 6.2828,
-   "excess_pp": 39.3,
+   "n": 35,
+   "days": 29,
+   "hr": 80.0,
+   "mean_ret": 6.0542,
+   "excess_pp": 37.38,
    "alpha": null,
    "t": null,
    "alpha_days": 1,
    "days_beat": 25,
-   "days_total": 28,
+   "days_total": 29,
    "oos_alpha": null,
    "oos_t": null,
    "oos_days": 0,
@@ -2233,9 +2233,9 @@
      "days": 0
     },
     "强涨": {
-     "n": 14,
-     "hr": 71.43,
-     "excess_pp": 19.4,
+     "n": 16,
+     "hr": 68.75,
+     "excess_pp": 16.5,
      "alpha": null,
      "t": null,
      "days": 1
@@ -2266,7 +2266,7 @@
     }
    },
    "verdict": "样本不足",
-   "alt_hr": 84.85
+   "alt_hr": 82.86
   },
   {
    "id": "briefWZ2",
@@ -2286,16 +2286,16 @@
      2.0
     ]
    ],
-   "n": 117,
-   "days": 72,
-   "hr": 71.79,
-   "mean_ret": 4.4001,
-   "excess_pp": 29.28,
+   "n": 119,
+   "days": 73,
+   "hr": 71.43,
+   "mean_ret": 4.3645,
+   "excess_pp": 28.81,
    "alpha": 4.1202,
    "t": 2.89,
    "alpha_days": 9,
    "days_beat": 57,
-   "days_total": 72,
+   "days_total": 73,
    "oos_alpha": null,
    "oos_t": null,
    "oos_days": 2,
@@ -2327,9 +2327,9 @@
      "days": 0
     },
     "强涨": {
-     "n": 41,
-     "hr": 78.05,
-     "excess_pp": 26.02,
+     "n": 43,
+     "hr": 76.74,
+     "excess_pp": 24.49,
      "alpha": 5.8547,
      "t": 2.67,
      "days": 5
@@ -2352,7 +2352,7 @@
     }
    },
    "verdict": "显著为正",
-   "alt_hr": 74.36
+   "alt_hr": 73.95
   },
   {
    "id": "briefWZ3",
@@ -2377,16 +2377,16 @@
      11.0
     ]
    ],
-   "n": 117,
-   "days": 72,
-   "hr": 71.79,
-   "mean_ret": 4.4001,
-   "excess_pp": 29.28,
+   "n": 119,
+   "days": 73,
+   "hr": 71.43,
+   "mean_ret": 4.3645,
+   "excess_pp": 28.81,
    "alpha": 4.1202,
    "t": 2.89,
    "alpha_days": 9,
    "days_beat": 57,
-   "days_total": 72,
+   "days_total": 73,
    "oos_alpha": null,
    "oos_t": null,
    "oos_days": 2,
@@ -2418,9 +2418,9 @@
      "days": 0
     },
     "强涨": {
-     "n": 41,
-     "hr": 78.05,
-     "excess_pp": 26.02,
+     "n": 43,
+     "hr": 76.74,
+     "excess_pp": 24.49,
      "alpha": 5.8547,
      "t": 2.67,
      "days": 5
@@ -2443,7 +2443,7 @@
     }
    },
    "verdict": "显著为正",
-   "alt_hr": 74.36
+   "alt_hr": 73.95
   },
   {
    "id": "briefWZ4",
@@ -2463,19 +2463,19 @@
      3.0
     ]
    ],
-   "n": 471,
-   "days": 134,
-   "hr": 66.45,
-   "mean_ret": 2.9026,
-   "excess_pp": 23.94,
-   "alpha": 2.4502,
-   "t": 6.16,
-   "alpha_days": 62,
+   "n": 475,
+   "days": 135,
+   "hr": 66.32,
+   "mean_ret": 2.8975,
+   "excess_pp": 23.69,
+   "alpha": 2.4382,
+   "t": 6.23,
+   "alpha_days": 63,
    "days_beat": 103,
-   "days_total": 134,
-   "oos_alpha": 2.3824,
-   "oos_t": 3.22,
-   "oos_days": 20,
+   "days_total": 135,
+   "oos_alpha": 2.3499,
+   "oos_t": 3.34,
+   "oos_days": 21,
    "need_days": 0,
    "buyable": null,
    "by_regime": {
@@ -2504,12 +2504,12 @@
      "days": 12
     },
     "强涨": {
-     "n": 164,
-     "hr": 73.17,
-     "excess_pp": 21.14,
-     "alpha": 3.3914,
-     "t": 6.73,
-     "days": 18
+     "n": 168,
+     "hr": 72.62,
+     "excess_pp": 20.37,
+     "alpha": 3.3024,
+     "t": 6.81,
+     "days": 19
     },
     "涨": {
      "n": 91,
@@ -2529,7 +2529,7 @@
     }
    },
    "verdict": "显著为正",
-   "alt_hr": 67.3
+   "alt_hr": 67.16
   },
   {
    "id": "briefWZ5",
@@ -2554,19 +2554,19 @@
      1.2
     ]
    ],
-   "n": 379,
-   "days": 120,
-   "hr": 65.44,
-   "mean_ret": 2.8228,
-   "excess_pp": 22.92,
-   "alpha": 2.5409,
-   "t": 5.33,
-   "alpha_days": 48,
+   "n": 383,
+   "days": 121,
+   "hr": 65.27,
+   "mean_ret": 2.8174,
+   "excess_pp": 22.65,
+   "alpha": 2.5237,
+   "t": 5.4,
+   "alpha_days": 49,
    "days_beat": 88,
-   "days_total": 120,
-   "oos_alpha": 1.9734,
-   "oos_t": 1.66,
-   "oos_days": 9,
+   "days_total": 121,
+   "oos_alpha": 1.9461,
+   "oos_t": 1.83,
+   "oos_days": 10,
    "need_days": 0,
    "buyable": null,
    "by_regime": {
@@ -2587,12 +2587,12 @@
      "days": 9
     },
     "强涨": {
-     "n": 150,
-     "hr": 73.33,
-     "excess_pp": 21.31,
-     "alpha": 3.7685,
+     "n": 154,
+     "hr": 72.73,
+     "excess_pp": 20.47,
+     "alpha": 3.6535,
      "t": 7.43,
-     "days": 17
+     "days": 18
     },
     "涨": {
      "n": 73,
@@ -2620,7 +2620,7 @@
     }
    },
    "verdict": "显著为正",
-   "alt_hr": 66.49
+   "alt_hr": 66.32
   },
   {
    "id": "briefWZ6",
@@ -2645,19 +2645,19 @@
      4.0
     ]
    ],
-   "n": 406,
-   "days": 129,
-   "hr": 66.01,
-   "mean_ret": 2.8776,
-   "excess_pp": 23.49,
-   "alpha": 2.2721,
-   "t": 5.27,
-   "alpha_days": 50,
+   "n": 409,
+   "days": 130,
+   "hr": 65.77,
+   "mean_ret": 2.8559,
+   "excess_pp": 23.15,
+   "alpha": 2.2141,
+   "t": 5.19,
+   "alpha_days": 51,
    "days_beat": 103,
-   "days_total": 129,
-   "oos_alpha": 2.6408,
-   "oos_t": 3.34,
-   "oos_days": 13,
+   "days_total": 130,
+   "oos_alpha": 2.4032,
+   "oos_t": 3.12,
+   "oos_days": 14,
    "need_days": 0,
    "buyable": null,
    "by_regime": {
@@ -2686,12 +2686,12 @@
      "days": 8
     },
     "强涨": {
-     "n": 147,
-     "hr": 72.11,
-     "excess_pp": 20.08,
-     "alpha": 3.2869,
-     "t": 5.93,
-     "days": 17
+     "n": 150,
+     "hr": 71.33,
+     "excess_pp": 19.08,
+     "alpha": 3.0662,
+     "t": 5.41,
+     "days": 18
     },
     "涨": {
      "n": 76,
@@ -2711,7 +2711,7 @@
     }
    },
    "verdict": "显著为正",
-   "alt_hr": 67.0
+   "alt_hr": 66.75
   },
   {
    "id": "briefWB1",
@@ -2731,35 +2731,35 @@
      5.0
     ]
    ],
-   "n": 8230,
-   "days": 178,
-   "hr": 49.78,
-   "mean_ret": 0.2861,
-   "excess_pp": 7.26,
-   "alpha": -0.2421,
-   "t": -2.95,
-   "alpha_days": 175,
+   "n": 8244,
+   "days": 179,
+   "hr": 49.76,
+   "mean_ret": 0.2849,
+   "excess_pp": 7.13,
+   "alpha": -0.2464,
+   "t": -3.01,
+   "alpha_days": 176,
    "days_beat": 87,
-   "days_total": 178,
-   "oos_alpha": -0.5608,
-   "oos_t": -4.5,
+   "days_total": 179,
+   "oos_alpha": -0.5491,
+   "oos_t": -4.45,
    "oos_days": 71,
    "need_days": 0,
    "buyable": {
-    "n": 8230,
-    "alpha": -0.2421,
-    "t": -2.95,
-    "days": 175,
-    "hr": 49.78
+    "n": 8244,
+    "alpha": -0.2464,
+    "t": -3.01,
+    "days": 176,
+    "hr": 49.76
    },
    "by_regime": {
     "强涨": {
-     "n": 3167,
-     "hr": 66.5,
-     "excess_pp": 14.47,
-     "alpha": 0.0125,
-     "t": 0.06,
-     "days": 30
+     "n": 3181,
+     "hr": 66.36,
+     "excess_pp": 14.11,
+     "alpha": -0.0204,
+     "t": -0.1,
+     "days": 31
     },
     "涨": {
      "n": 2003,
@@ -2803,7 +2803,7 @@
     }
    },
    "verdict": "显著为负",
-   "alt_hr": 49.17
+   "alt_hr": 49.15
   },
   {
    "id": "briefWB2",
@@ -2823,35 +2823,35 @@
      50.0
     ]
    ],
-   "n": 7227,
-   "days": 178,
-   "hr": 44.04,
-   "mean_ret": -0.1501,
-   "excess_pp": 1.53,
-   "alpha": -0.0393,
-   "t": -0.42,
-   "alpha_days": 177,
+   "n": 7247,
+   "days": 179,
+   "hr": 44.06,
+   "mean_ret": -0.1483,
+   "excess_pp": 1.44,
+   "alpha": -0.0397,
+   "t": -0.43,
+   "alpha_days": 178,
    "days_beat": 100,
-   "days_total": 178,
-   "oos_alpha": -0.0527,
-   "oos_t": -0.37,
+   "days_total": 179,
+   "oos_alpha": -0.0543,
+   "oos_t": -0.38,
    "oos_days": 72,
-   "need_days": 3837,
+   "need_days": 3673,
    "buyable": {
-    "n": 7227,
-    "alpha": -0.0393,
-    "t": -0.42,
-    "days": 177,
-    "hr": 44.04
+    "n": 7247,
+    "alpha": -0.0397,
+    "t": -0.43,
+    "days": 178,
+    "hr": 44.06
    },
    "by_regime": {
     "强涨": {
-     "n": 2042,
+     "n": 2062,
      "hr": 50.1,
-     "excess_pp": -1.93,
-     "alpha": -0.0416,
-     "t": -0.17,
-     "days": 30
+     "excess_pp": -2.16,
+     "alpha": -0.0434,
+     "t": -0.18,
+     "days": 31
     },
     "涨": {
      "n": 1825,
@@ -2895,7 +2895,7 @@
     }
    },
    "verdict": "不显著",
-   "alt_hr": 43.24
+   "alt_hr": 43.25
   },
   {
    "id": "briefWB3",
@@ -2915,35 +2915,35 @@
      3.0
     ]
    ],
-   "n": 25260,
-   "days": 178,
-   "hr": 45.95,
-   "mean_ret": -0.0481,
-   "excess_pp": 3.44,
-   "alpha": -0.1801,
-   "t": -3.6,
-   "alpha_days": 178,
+   "n": 25309,
+   "days": 179,
+   "hr": 45.94,
+   "mean_ret": -0.0487,
+   "excess_pp": 3.32,
+   "alpha": -0.1843,
+   "t": -3.69,
+   "alpha_days": 179,
    "days_beat": 85,
-   "days_total": 178,
-   "oos_alpha": -0.354,
-   "oos_t": -4.97,
+   "days_total": 179,
+   "oos_alpha": -0.3499,
+   "oos_t": -4.95,
    "oos_days": 72,
    "need_days": 0,
    "buyable": {
-    "n": 25260,
-    "alpha": -0.1801,
-    "t": -3.6,
-    "days": 178,
-    "hr": 45.95
+    "n": 25309,
+    "alpha": -0.1843,
+    "t": -3.69,
+    "days": 179,
+    "hr": 45.94
    },
    "by_regime": {
     "强涨": {
-     "n": 8066,
-     "hr": 61.99,
-     "excess_pp": 9.96,
-     "alpha": -0.049,
-     "t": -0.35,
-     "days": 30
+     "n": 8115,
+     "hr": 61.86,
+     "excess_pp": 9.61,
+     "alpha": -0.0774,
+     "t": -0.56,
+     "days": 31
     },
     "平": {
      "n": 5351,
@@ -2987,7 +2987,7 @@
     }
    },
    "verdict": "显著为负",
-   "alt_hr": 45.27
+   "alt_hr": 45.26
   },
   {
    "id": "briefWB4",
@@ -3007,35 +3007,35 @@
      2.0
     ]
    ],
-   "n": 44666,
-   "days": 178,
-   "hr": 44.74,
-   "mean_ret": -0.1025,
-   "excess_pp": 2.22,
-   "alpha": -0.1635,
-   "t": -5.44,
-   "alpha_days": 178,
+   "n": 44801,
+   "days": 179,
+   "hr": 44.77,
+   "mean_ret": -0.102,
+   "excess_pp": 2.15,
+   "alpha": -0.1655,
+   "t": -5.52,
+   "alpha_days": 179,
    "days_beat": 85,
-   "days_total": 178,
-   "oos_alpha": -0.2773,
-   "oos_t": -5.37,
+   "days_total": 179,
+   "oos_alpha": -0.2707,
+   "oos_t": -5.34,
    "oos_days": 72,
    "need_days": 0,
    "buyable": {
-    "n": 44666,
-    "alpha": -0.1635,
-    "t": -5.44,
-    "days": 178,
-    "hr": 44.74
+    "n": 44801,
+    "alpha": -0.1655,
+    "t": -5.52,
+    "days": 179,
+    "hr": 44.77
    },
    "by_regime": {
     "强涨": {
-     "n": 13292,
-     "hr": 58.77,
-     "excess_pp": 6.75,
-     "alpha": -0.0866,
-     "t": -0.98,
-     "days": 30
+     "n": 13427,
+     "hr": 58.73,
+     "excess_pp": 6.48,
+     "alpha": -0.1008,
+     "t": -1.16,
+     "days": 31
     },
     "平": {
      "n": 10244,
@@ -3079,7 +3079,7 @@
     }
    },
    "verdict": "显著为负",
-   "alt_hr": 44.13
+   "alt_hr": 44.17
   },
   {
    "id": "briefWB5",
@@ -3099,35 +3099,35 @@
      20.0
     ]
    ],
-   "n": 30154,
-   "days": 178,
-   "hr": 42.93,
-   "mean_ret": -0.1978,
-   "excess_pp": 0.42,
-   "alpha": -0.0876,
-   "t": -1.98,
-   "alpha_days": 178,
+   "n": 30244,
+   "days": 179,
+   "hr": 42.97,
+   "mean_ret": -0.195,
+   "excess_pp": 0.34,
+   "alpha": -0.0863,
+   "t": -1.96,
+   "alpha_days": 179,
    "days_beat": 101,
-   "days_total": 178,
-   "oos_alpha": -0.082,
-   "oos_t": -1.19,
+   "days_total": 179,
+   "oos_alpha": -0.072,
+   "oos_t": -1.05,
    "oos_days": 72,
-   "need_days": 4,
+   "need_days": 8,
    "buyable": {
-    "n": 30154,
-    "alpha": -0.0876,
-    "t": -1.98,
-    "days": 178,
-    "hr": 42.93
+    "n": 30244,
+    "alpha": -0.0863,
+    "t": -1.96,
+    "days": 179,
+    "hr": 42.97
    },
    "by_regime": {
     "强涨": {
-     "n": 8179,
-     "hr": 49.93,
-     "excess_pp": -2.09,
-     "alpha": -0.0876,
-     "t": -0.68,
-     "days": 30
+     "n": 8269,
+     "hr": 49.98,
+     "excess_pp": -2.27,
+     "alpha": -0.0799,
+     "t": -0.64,
+     "days": 31
     },
     "平": {
      "n": 6719,
@@ -3171,7 +3171,7 @@
     }
    },
    "verdict": "不显著",
-   "alt_hr": 42.82
+   "alt_hr": 42.85
   },
   {
    "id": "briefWB6",
@@ -3191,35 +3191,35 @@
      0.5
     ]
    ],
-   "n": 23336,
-   "days": 178,
-   "hr": 40.3,
-   "mean_ret": -0.2009,
-   "excess_pp": -2.22,
-   "alpha": -0.006,
-   "t": -0.15,
-   "alpha_days": 178,
-   "days_beat": 86,
-   "days_total": 178,
-   "oos_alpha": 0.0505,
-   "oos_t": 0.84,
+   "n": 23451,
+   "days": 179,
+   "hr": 40.45,
+   "mean_ret": -0.196,
+   "excess_pp": -2.18,
+   "alpha": -0.0048,
+   "t": -0.12,
+   "alpha_days": 179,
+   "days_beat": 87,
+   "days_total": 179,
+   "oos_alpha": 0.0498,
+   "oos_t": 0.83,
    "oos_days": 72,
-   "need_days": 31467,
+   "need_days": 49544,
    "buyable": {
-    "n": 23336,
-    "alpha": -0.006,
-    "t": -0.15,
-    "days": 178,
-    "hr": 40.3
+    "n": 23451,
+    "alpha": -0.0048,
+    "t": -0.12,
+    "days": 179,
+    "hr": 40.45
    },
    "by_regime": {
     "强涨": {
-     "n": 4705,
-     "hr": 44.59,
-     "excess_pp": -7.44,
-     "alpha": -0.2277,
-     "t": -1.38,
-     "days": 30
+     "n": 4820,
+     "hr": 45.21,
+     "excess_pp": -7.05,
+     "alpha": -0.2138,
+     "t": -1.33,
+     "days": 31
     },
     "平": {
      "n": 5873,
@@ -3263,7 +3263,7 @@
     }
    },
    "verdict": "不显著",
-   "alt_hr": 41.06
+   "alt_hr": 41.23
   }
  ],
  "gate_candidates": [
@@ -3298,7 +3298,7 @@
    "live": false
   }
  ],
- "gate_oos_excess": -1.7,
+ "gate_oos_excess": -2.3,
  "regime_order": [
   "强涨",
   "涨",
@@ -3309,5 +3309,5 @@
  ],
  "warnings": [],
  "registry_note": "rule_registry.json + decision_brief/regime_rules/discovered_rules 自动派生",
- "elapsed": 4.55
+ "elapsed": 5.64
 }
